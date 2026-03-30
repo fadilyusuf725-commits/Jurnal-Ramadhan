@@ -1,0 +1,4451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Kegiatan Ramadan | Mochamad Fadhillah Yusup Fauzan</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314353a'/%3E%3Ccircle cx='30' cy='30' r='16' fill='%23FFD700'/%3E%3Ccircle cx='38' cy='26' r='14' fill='%2314353a'/%3E%3C/svg%3E">
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+    :root {
+      --gold: #ffd700;
+      --gold-deep: #b98400;
+      --teal: #20b2aa;
+      --teal-deep: #0f6460;
+      --navy: #15343a;
+      --ink: #1b3337;
+      --muted: #61767a;
+      --paper: #fffdf7;
+      --paper-soft: #fff6e1;
+      --line: rgba(21, 52, 58, 0.1);
+      --line-strong: rgba(21, 52, 58, 0.18);
+      --shadow-lg: 0 34px 82px rgba(7, 25, 29, 0.18);
+      --shadow-md: 0 18px 42px rgba(7, 25, 29, 0.14);
+      --shadow-sm: 0 12px 24px rgba(7, 25, 29, 0.1);
+      --radius-xl: 32px;
+      --radius-lg: 22px;
+      --radius-md: 18px;
+      --page-width: 1200px;
+      --header-height: 122px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 12%, rgba(255, 215, 0, 0.28), transparent 22%),
+        radial-gradient(circle at 84% 14%, rgba(32, 178, 170, 0.2), transparent 24%),
+        linear-gradient(180deg, #103036 0%, #173a40 18%, #fcf8ed 18%, #fffdf7 58%, #eef8f7 100%);
+      overflow-x: hidden;
+    }
+    .stars { position: fixed; inset: 0; pointer-events: none; z-index: -1; }
+    .stars span {
+      position: absolute;
+      width: 4px; height: 4px; border-radius: 999px;
+      background: rgba(255, 247, 222, 0.88); box-shadow: 0 0 14px rgba(255, 240, 180, 0.9);
+      animation: twinkle 4s ease-in-out infinite;
+    }
+    .stars span:nth-child(1) { top: 52px; left: 10%; }
+    .stars span:nth-child(2) { top: 84px; left: 24%; animation-delay: 1.1s; }
+    .stars span:nth-child(3) { top: 66px; left: 39%; animation-delay: 2.2s; }
+    .stars span:nth-child(4) { top: 118px; left: 57%; animation-delay: 0.6s; }
+    .stars span:nth-child(5) { top: 78px; left: 72%; animation-delay: 2.8s; }
+    .stars span:nth-child(6) { top: 108px; left: 88%; animation-delay: 1.7s; }
+    .progress { position: fixed; top: 0; left: 0; width: 100%; height: 5px; z-index: 80; background: rgba(255,255,255,0.08); }
+    .progress span {
+      display: block; width: 14.28%; height: 100%;
+      background: linear-gradient(90deg, var(--gold), #ffec97 48%, var(--teal));
+      box-shadow: 0 0 18px rgba(255, 215, 0, 0.28);
+      transition: width .28s ease;
+    }
+    .masthead {
+      position: sticky; top: 0; z-index: 70; padding-top: 5px;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(180deg, rgba(255, 251, 241, 0.94), rgba(255, 250, 244, 0.84));
+      border-bottom: 1px solid rgba(21, 52, 58, 0.08);
+      transition: transform .34s cubic-bezier(.2,.9,.2,1), background .24s ease, box-shadow .24s ease;
+      will-change: transform;
+    }
+    .masthead.is-hidden {
+      transform: translateY(calc(-100% - 8px));
+      box-shadow: none;
+    }
+    .masthead-inner, .chapter-nav, .book-shell { max-width: var(--page-width); margin: 0 auto; }
+    .masthead-inner {
+      min-height: var(--header-height); padding: 14px 18px 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    }
+    .brand { display: flex; align-items: center; gap: 16px; min-width: 0; }
+    .logo-row, .hero-logos { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .logo-frame {
+      display: grid; place-items: center; overflow: hidden;
+      border-radius: 18px; border: 1px solid var(--line);
+      background: rgba(255,255,255,0.96); box-shadow: var(--shadow-sm);
+    }
+    .logo-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .logo-pgsd { width: 128px; height: 68px; padding: 10px 12px; }
+    .logo-upi { width: 62px; height: 62px; padding: 6px; opacity: .96; }
+    .logo-class { width: 62px; height: 62px; padding: 6px; background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(251,245,226,0.94)); }
+    .brand-copy p {
+      margin: 0; color: var(--teal-deep); font-size: .78rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+    }
+    .brand-copy h1 { margin: 6px 0 4px; font-size: clamp(1.08rem, 2vw, 1.38rem); line-height: 1.14; letter-spacing: -.03em; }
+    .brand-copy span { display: block; color: var(--muted); font-size: .9rem; line-height: 1.45; }
+    .header-side { display: grid; justify-items: end; gap: 8px; }
+    .page-badge {
+      display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px;
+      border-radius: 999px; background: rgba(21, 52, 58, 0.06);
+      font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    }
+    .page-badge strong { color: var(--gold-deep); font-size: .94rem; }
+    .page-caption { color: var(--muted); font-size: .86rem; text-align: right; }
+    .chapter-wrap { border-top: 1px solid rgba(21, 52, 58, 0.05); }
+    .chapter-nav {
+      display: flex; gap: 10px; padding: 12px 18px 16px; overflow-x: auto; scrollbar-width: none;
+    }
+    .chapter-nav::-webkit-scrollbar { display: none; }
+    .chapter-btn {
+      flex: 0 0 auto; border: 0; border-radius: 999px; padding: 10px 14px;
+      background: rgba(21, 52, 58, 0.06); color: var(--muted);
+      font: inherit; font-size: .84rem; font-weight: 700; cursor: pointer;
+      transition: transform .24s ease, background .24s ease, color .24s ease, box-shadow .24s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .chapter-btn span { color: var(--gold-deep); margin-right: 6px; }
+    .chapter-btn:hover, .chapter-btn:focus-visible, .chapter-btn.is-active {
+      outline: none; transform: translateY(-2px);
+      background: linear-gradient(180deg, rgba(255,215,0,.22), rgba(255,248,219,.9));
+      color: var(--navy); box-shadow: 0 10px 24px rgba(255,215,0,.18);
+    }
+    .book-shell { padding: 30px 18px 84px; }
+    .page { display: none; animation: pageIn .66s cubic-bezier(.22,1,.36,1); }
+    .page.is-active { display: block; }
+    .page-frame {
+      position: relative; overflow: hidden; isolation: isolate;
+      padding: 32px; border-radius: 38px; border: 1px solid rgba(255,255,255,0.34);
+      background:
+        radial-gradient(circle at top right, rgba(255,255,255,.44), transparent 28%),
+        linear-gradient(180deg, rgba(255,255,255,.97), rgba(255,251,242,.95));
+      box-shadow: var(--shadow-lg);
+    }
+    .page-frame::before, .page-frame::after {
+      content: ""; position: absolute; border-radius: 999px; pointer-events: none; z-index: -1;
+    }
+    .page-frame::before { top: -70px; right: -60px; width: 220px; height: 220px; background: radial-gradient(circle, rgba(255,215,0,.16), transparent 68%); }
+    .page-frame::after { left: -70px; bottom: -100px; width: 220px; height: 220px; background: radial-gradient(circle, rgba(32,178,170,.14), transparent 72%); }
+    .watermark {
+      position: absolute; right: 24px; bottom: 18px; width: 120px; opacity: .05; filter: saturate(0); pointer-events: none;
+    }
+    .page-meta { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 10px; padding: 10px 14px;
+      border-radius: 999px; background: rgba(21, 52, 58, 0.06);
+      color: var(--teal-deep); font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .chip img { width: 20px; height: 20px; object-fit: contain; border-radius: 8px; }
+    .counter { color: var(--muted); font-size: .86rem; font-weight: 600; }
+    .title { margin: 0 0 10px; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.03; letter-spacing: -.04em; }
+    .subtitle { margin: 0; max-width: 760px; color: var(--muted); font-size: 1rem; line-height: 1.76; }
+    .grid-2, .grid-3, .flow { display: grid; gap: 22px; }
+    .grid-2 {
+      grid-template-columns: minmax(0,1.08fr) minmax(320px,.92fr);
+      margin-top: 26px;
+      align-items: stretch;
+    }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0,1fr)); margin-top: 26px; }
+    .card, .dark-card {
+      position: relative; border-radius: var(--radius-xl); border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,251,241,.96));
+      box-shadow: var(--shadow-md); transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+    }
+    .card:hover, .card:focus-within, .tilt:hover, .tilt:focus-within {
+      transform: translateY(-8px) rotateX(8deg) rotateY(-4deg);
+      box-shadow: 0 28px 64px rgba(7, 25, 29, 0.18);
+      border-color: rgba(255,215,0,.32);
+    }
+    .click-burst-card {
+      cursor: pointer;
+    }
+    .click-burst-card .card-spark-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      border-radius: inherit;
+      pointer-events: none;
+      z-index: 20;
+    }
+    .click-burst-card.is-bursting {
+      border-color: rgba(255,215,0,.36);
+      box-shadow: 0 30px 68px rgba(7,25,29,.18);
+    }
+    .card-spark {
+      position: absolute;
+      left: var(--spark-origin-x);
+      top: var(--spark-origin-y);
+      transform: translate(-50%, -50%);
+      font-size: var(--spark-size, 24px);
+      line-height: 1;
+      opacity: 0;
+      user-select: none;
+      will-change: transform, opacity;
+      animation: burstScatterFall var(--spark-duration, 1.72s) cubic-bezier(.22,.9,.26,1) forwards;
+    }
+    .card-spark.star {
+      color: #f3bf32;
+      text-shadow:
+        0 0 14px rgba(255,215,0,.38),
+        0 0 30px rgba(32,178,170,.2);
+    }
+    .card-spark.moon {
+      color: #ffe7a3;
+      text-shadow:
+        0 0 16px rgba(255,238,179,.34),
+        0 0 32px rgba(255,215,0,.18);
+    }
+    .card { padding: 26px; }
+    .dark-card {
+      padding: 24px; color: white;
+      background: linear-gradient(180deg, rgba(21,52,58,.98), rgba(23,74,80,.94));
+    }
+    .dark-card p, .dark-card li { color: rgba(255,255,255,.84); line-height: 1.8; }
+    .tag {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px;
+      background: rgba(255,255,255,.14); color: #fff4cb; font-size: .82rem; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+    }
+    .hero-card {
+      background:
+        radial-gradient(circle at 18% 22%, rgba(255,215,0,.28), transparent 18%),
+        linear-gradient(155deg, #173f45 0%, #1b454c 26%, #faf5e8 26%, #fffdf7 100%);
+    }
+    .hero-card::after {
+      content: ""; position: absolute; top: 26px; right: 24px; width: 136px; height: 136px; border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #fff5bf, rgba(255,218,103,.96) 54%, rgba(255,215,0,.1) 56%);
+      box-shadow: 0 0 60px rgba(255,215,0,.22);
+    }
+    .cover-grid { display: grid; grid-template-columns: minmax(0,1.12fr) minmax(320px,.88fr); gap: 22px; margin-top: 26px; }
+    .cover-main {
+      background:
+        linear-gradient(155deg, rgba(17, 57, 62, 0.98) 0%, rgba(23, 78, 84, 0.96) 34%, rgba(255, 249, 238, 0.98) 34%, rgba(255, 255, 255, 0.98) 100%);
+    }
+    .cover-side {
+      background:
+        linear-gradient(180deg, rgba(255, 248, 233, 0.98), rgba(243, 252, 250, 0.96));
+    }
+    .cover-main .tag {
+      background: rgba(14, 46, 51, 0.82);
+      color: #fff6d4;
+      box-shadow: 0 14px 28px rgba(7, 25, 29, 0.14);
+    }
+    .cover-copy {
+      position: relative;
+      z-index: 1;
+      max-width: 620px;
+      margin-top: 118px;
+      padding: 24px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.84);
+      box-shadow: 0 18px 40px rgba(7, 25, 29, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.44);
+      backdrop-filter: blur(10px);
+    }
+    .cover-copy h2 { margin: 18px 0 12px; font-size: clamp(2.5rem, 5vw, 4.1rem); line-height: .97; letter-spacing: -.05em; color: #0f3035; }
+    .cover-copy p { margin: 0; color: #24454a; line-height: 1.8; }
+    .info-stack { display: grid; gap: 12px; }
+    .info-box {
+      padding: 16px 18px; border-radius: 20px; background: rgba(21,52,58,.05);
+      border: 1px solid rgba(21,52,58,.08);
+    }
+    .info-box span { display: block; margin-bottom: 4px; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .info-box strong { display: block; color: var(--navy); line-height: 1.55; font-size: 1rem; }
+    .profile-layout {
+      display: grid;
+      grid-template-columns: minmax(240px, 0.78fr) minmax(0, 1.22fr);
+      gap: 22px;
+      align-items: start;
+    }
+    .profile-identity {
+      display: grid;
+      gap: 16px;
+    }
+    .profile-portrait {
+      position: relative;
+      padding: 18px;
+      border-radius: 28px;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        linear-gradient(180deg, rgba(255, 250, 239, 0.98), rgba(241, 251, 249, 0.96));
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+    .profile-portrait::before {
+      content: "";
+      position: absolute;
+      inset: -34px auto auto -30px;
+      width: 142px;
+      height: 142px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,215,0,.22), transparent 68%);
+      opacity: .86;
+    }
+    .page[data-title="Profil dan Gambaran Ramadan"] .page-frame {
+      min-height: calc(100dvh - var(--header-height) - 130px);
+    }
+    .profile-grid {
+      grid-template-columns: minmax(0,1.12fr) minmax(340px,.88fr);
+      align-items: stretch;
+    }
+    .profile-grid > .card {
+      height: 100%;
+      display: grid;
+      align-content: start;
+    }
+    .profile-grid .profile-layout {
+      height: 100%;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+    .profile-grid .profile-portrait {
+      height: auto;
+      display: grid;
+      grid-template-columns: minmax(252px, .9fr) minmax(0, 1fr);
+      grid-template-areas:
+        "visual side";
+      gap: 18px 20px;
+      align-items: stretch;
+      width: 100%;
+      max-width: none;
+      margin-inline: auto;
+      justify-self: stretch;
+      padding: 14px;
+      border-radius: 30px;
+      background:
+        radial-gradient(circle at top left, rgba(255,215,0,.14), transparent 26%),
+        linear-gradient(180deg, rgba(236,244,243,.98), rgba(250,252,248,.96));
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 18px 42px rgba(7,25,29,.08);
+    }
+    .profile-grid .profile-portrait-visual {
+      grid-area: visual;
+      min-height: 330px;
+      width: 100%;
+      max-width: 282px;
+      justify-self: start;
+      aspect-ratio: 4 / 5;
+      border-radius: 30px;
+      box-shadow: 0 22px 52px rgba(7,25,29,.14);
+    }
+    .profile-grid .profile-portrait-image {
+      object-position: 50% 20%;
+    }
+    .profile-grid .profile-identity {
+      display: flex;
+      flex-direction: column;
+      align-content: start;
+      height: 100%;
+      padding-right: 0;
+    }
+    .profile-identity-head {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .profile-identity-head .mini-title {
+      margin: 0;
+    }
+    .profile-identity-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.68;
+    }
+    .profile-grid .detail-list {
+      padding: 18px 18px 14px;
+      padding-right: 16px;
+      border-radius: 24px;
+      border: 1px solid rgba(21,52,58,.07);
+      background:
+        radial-gradient(circle at top right, rgba(255,215,0,.08), transparent 24%),
+        linear-gradient(180deg, rgba(250,252,250,.98), rgba(244,250,248,.95));
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.42);
+    }
+    .profile-grid .detail-row {
+      grid-template-columns: 126px minmax(0,1fr);
+      gap: 16px;
+      align-items: start;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed rgba(21,52,58,.10);
+    }
+    .profile-grid .detail-row:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+    .profile-grid .detail-row span {
+      padding-top: 2px;
+      color: #6a8183;
+      font-weight: 700;
+      letter-spacing: .01em;
+    }
+    .profile-grid .detail-row strong {
+      padding-right: 10px;
+      color: var(--navy);
+      line-height: 1.56;
+    }
+    .profile-flow {
+      grid-template-rows: auto 1fr;
+      height: 100%;
+    }
+    .profile-flow > .grid-3 {
+      height: 100%;
+      align-items: stretch;
+    }
+    .profile-flow > .grid-3 > .card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .profile-intro-card {
+      display: grid;
+      gap: 16px;
+      overflow: hidden;
+      isolation: isolate;
+      transform-style: preserve-3d;
+      background:
+        radial-gradient(circle at top right, rgba(255,215,0,.18), transparent 24%),
+        radial-gradient(circle at bottom left, rgba(32,178,170,.16), transparent 28%),
+        linear-gradient(180deg, rgba(21,52,58,.98), rgba(23,74,80,.94));
+    }
+    .profile-intro-card::before {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border-radius: 26px;
+      border: 1px solid rgba(255,255,255,.08);
+      opacity: .72;
+      transition: transform .28s ease, opacity .28s ease, border-color .28s ease;
+      pointer-events: none;
+    }
+    .profile-intro-card::after {
+      content: "";
+      position: absolute;
+      right: -26px;
+      top: -26px;
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,215,0,.28), transparent 68%);
+      opacity: .72;
+      transition: transform .34s ease, opacity .34s ease;
+      pointer-events: none;
+    }
+    .profile-intro-card p {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      font-size: .98rem;
+      line-height: 1.8;
+      transition: transform .28s ease;
+    }
+    .profile-intro-head {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 8px;
+    }
+    .profile-intro-kicker {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.1);
+      color: #fff3c6;
+      font-size: .74rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .profile-intro-head h3 {
+      margin: 0;
+      color: #fffdf3;
+      font-size: 1.28rem;
+      line-height: 1.24;
+      letter-spacing: -.02em;
+    }
+    .profile-intro-foot {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+    }
+    .profile-intro-foot span {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.08);
+      color: rgba(255,255,255,.88);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    .profile-intro-card:hover::before,
+    .profile-intro-card:focus-within::before {
+      transform: translate3d(0, -4px, 24px);
+      border-color: rgba(255,255,255,.16);
+    }
+    .profile-intro-card:hover::after,
+    .profile-intro-card:focus-within::after {
+      transform: translate3d(-8px, 8px, 20px) scale(1.06);
+      opacity: .92;
+    }
+    .profile-intro-card:hover p,
+    .profile-intro-card:focus-within p {
+      transform: translate3d(0, -2px, 28px);
+    }
+    .profile-portrait-visual {
+      position: relative;
+      min-height: 280px;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        radial-gradient(circle at 50% 12%, rgba(255, 255, 255, 0.72), transparent 26%),
+        linear-gradient(180deg, rgba(21,52,58,.96), rgba(24,78,84,.92) 46%, rgba(255,252,245,.96) 46%, rgba(255,255,255,.98) 100%);
+    }
+    .profile-portrait-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1);
+      transform-origin: center top;
+      transition: opacity .28s ease, transform .28s ease;
+      z-index: 2;
+    }
+    .profile-portrait-visual.has-photo {
+      padding: 0;
+      background: linear-gradient(180deg, #d7e2e1, #f7faf9);
+    }
+    .profile-portrait-visual.has-photo::before,
+    .profile-portrait-visual.has-photo::after {
+      display: none;
+    }
+    .profile-portrait-visual.has-photo .profile-portrait-image {
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 20%;
+      opacity: 1;
+      border-radius: 30px;
+      background: #edf1f0;
+      box-shadow: none;
+    }
+    .profile-portrait-visual.has-photo .portrait-initials {
+      display: none;
+    }
+    .profile-portrait-visual::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 42px;
+      width: 148px;
+      height: 188px;
+      border-radius: 90px 90px 40px 40px;
+      background: linear-gradient(180deg, rgba(255,255,255,.9), rgba(245,250,249,.74));
+      transform: translateX(-50%);
+      box-shadow: 0 20px 40px rgba(7,25,29,.12);
+    }
+    .profile-portrait-visual::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 56px;
+      width: 116px;
+      height: 116px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(245,250,249,.84));
+      transform: translateX(-50%);
+      box-shadow: 0 18px 32px rgba(7,25,29,.12);
+    }
+    .portrait-initials {
+      position: absolute;
+      inset: 26px 0 auto;
+      text-align: center;
+      color: #fff6d4;
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      text-shadow: 0 10px 24px rgba(7,25,29,.28);
+      z-index: 1;
+    }
+    .portrait-side {
+      grid-area: side;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-self: stretch;
+      min-height: 100%;
+      padding: 8px 0 2px;
+    }
+    .portrait-caption {
+      margin: 0;
+      padding: 18px;
+      border-radius: 22px;
+      background: rgba(255,255,255,.82);
+      border: 1px solid rgba(21,52,58,.08);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.48);
+      color: #4f666a;
+      font-size: .85rem;
+      line-height: 1.7;
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+    .portrait-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.96);
+      border: 1px solid rgba(21,52,58,.08);
+      box-shadow: 0 12px 24px rgba(7,25,29,.1);
+      color: var(--teal-deep);
+      font-size: .84rem;
+      font-weight: 700;
+      position: relative;
+      z-index: 3;
+      align-self: flex-start;
+    }
+    .page[data-title="Profil dan Gambaran Ramadan"] .profile-flow > .grid-3 > .card {
+      padding: 22px 20px 18px;
+    }
+    .page[data-title="Profil dan Gambaran Ramadan"] .profile-flow > .grid-3 .mini-title {
+      margin: 14px 0 10px;
+      font-size: 1.06rem;
+      line-height: 1.28;
+    }
+    .page[data-title="Profil dan Gambaran Ramadan"] .profile-flow > .grid-3 .mini-copy {
+      font-size: .85rem;
+      line-height: 1.64;
+    }
+    .leadership-column,
+    .support-stack {
+      display: grid;
+      gap: 22px;
+      align-content: start;
+    }
+    .leadership-album {
+      margin-top: 0;
+      padding: 18px;
+      border-radius: 24px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,255,253,.95));
+      box-shadow: var(--shadow-sm);
+      transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, background .28s ease;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .leadership-album-panel {
+      position: relative;
+      border-radius: 30px;
+      isolation: isolate;
+      transform-origin: center top;
+    }
+    .leadership-album-panel .album-single,
+    .leadership-album-panel .album-visual,
+    .leadership-album-panel .album-caption {
+      transition: transform .32s ease, box-shadow .32s ease, opacity .28s ease;
+    }
+    .leadership-album-panel:hover .album-single,
+    .leadership-album-panel:focus-within .album-single {
+      transform: translateZ(10px);
+    }
+    .leadership-album-panel:hover .album-visual,
+    .leadership-album-panel:focus-within .album-visual {
+      transform: translateY(-2px) translateZ(16px);
+      box-shadow: 0 20px 38px rgba(7,25,29,.12);
+    }
+    .leadership-album-panel:hover .album-caption,
+    .leadership-album-panel:focus-within .album-caption {
+      transform: translateY(-1px) translateZ(8px);
+    }
+    .leadership-album-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .leadership-album-head h3 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 1rem;
+      letter-spacing: -.02em;
+    }
+    .leadership-album-head span {
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 600;
+    }
+    .album-grid {
+      display: block;
+    }
+    .album-single {
+      border-radius: 18px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: rgba(255,255,255,.92);
+      padding: 14px;
+      display: grid;
+      gap: 14px;
+    }
+    .album-visual {
+      position: relative;
+      min-height: 278px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        linear-gradient(135deg, rgba(255,215,0,.2), rgba(32,178,170,.16)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,248,230,.9));
+      display: block;
+      padding: 12px;
+      isolation: isolate;
+    }
+    .album-visual.has-real-photo {
+      background:
+        radial-gradient(circle at top right, rgba(255,215,0,.14), transparent 26%),
+        radial-gradient(circle at bottom left, rgba(32,178,170,.16), transparent 30%),
+        linear-gradient(180deg, rgba(247,251,250,.96), rgba(239,247,245,.94));
+    }
+    .album-visual::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: 10px;
+      border: 1px dashed rgba(21,52,58,.18);
+      z-index: 2;
+      pointer-events: none;
+    }
+    .album-photo-backdrop {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: blur(28px) saturate(.88);
+      transform: scale(1.1);
+      opacity: .18;
+      z-index: 0;
+    }
+    .album-photo-stage {
+      position: absolute;
+      inset: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+    }
+    .album-photo-frame {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      border-radius: 22px;
+      background: rgba(255,255,255,.46);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.34);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.46), 0 20px 36px rgba(7,25,29,.10);
+    }
+    .album-photo-card {
+      position: relative;
+      height: 100%;
+      min-height: 226px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 20px 36px rgba(7,25,29,.12);
+      animation: albumPhotoIn .38s cubic-bezier(.2,.9,.2,1);
+    }
+    .album-photo-card::before {
+      content: "";
+      position: absolute;
+      inset: 12px 12px 68px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.34);
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+    .album-photo-scene {
+      position: absolute;
+      inset: 14px 14px 78px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: linear-gradient(160deg, rgba(255,250,232,.98), rgba(232,248,245,.96));
+    }
+    .album-photo-scene::before,
+    .album-photo-scene::after {
+      content: "";
+      position: absolute;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+    .album-photo-scene::before {
+      width: 170px;
+      height: 170px;
+      top: -54px;
+      right: -34px;
+      background: radial-gradient(circle, rgba(255,215,0,.34), transparent 68%);
+    }
+    .album-photo-scene::after {
+      width: 160px;
+      height: 160px;
+      bottom: -70px;
+      left: -40px;
+      background: radial-gradient(circle, rgba(32,178,170,.28), transparent 72%);
+    }
+    .album-photo-scene.visual-1 {
+      background:
+        linear-gradient(160deg, rgba(255,245,204,.94), rgba(229,247,243,.92)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(247,250,255,.9));
+    }
+    .album-photo-scene.visual-2 {
+      background:
+        linear-gradient(160deg, rgba(228,250,246,.96), rgba(255,246,212,.9)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(243,251,250,.92));
+    }
+    .album-photo-scene.visual-3 {
+      background:
+        linear-gradient(160deg, rgba(242,245,255,.96), rgba(255,242,210,.92)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(246,249,255,.92));
+    }
+    .album-photo-scene.visual-4 {
+      background:
+        linear-gradient(160deg, rgba(255,239,214,.94), rgba(231,248,244,.94)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(245,252,250,.92));
+    }
+    .album-photo-scene.visual-5 {
+      background:
+        linear-gradient(160deg, rgba(233,244,247,.96), rgba(255,244,205,.9)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(244,248,255,.92));
+    }
+    .album-photo-surface {
+      position: absolute;
+      inset: 18px;
+      border-radius: 16px;
+      border: 1px dashed rgba(21,52,58,.14);
+      overflow: hidden;
+    }
+    .album-photo-surface::before,
+    .album-photo-surface::after {
+      content: "";
+      position: absolute;
+      border-radius: 24px;
+      background: rgba(255,255,255,.38);
+      filter: blur(2px);
+    }
+    .album-photo-surface::before {
+      inset: auto 20px 26px auto;
+      width: 150px;
+      height: 64px;
+    }
+    .album-photo-surface::after {
+      inset: 22px auto auto 18px;
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+    }
+    .album-photo-chip {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      z-index: 2;
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: rgba(21,52,58,.72);
+      color: #fff4cb;
+      font-size: .68rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 22px rgba(7,25,29,.18);
+    }
+    .album-real-photo {
+      position: absolute;
+      inset: 12px;
+      width: calc(100% - 24px);
+      height: calc(100% - 24px);
+      border-radius: 16px;
+      object-fit: cover;
+      object-position: var(--album-photo-position, center center);
+      z-index: 1;
+      background: #f2f5f4;
+      box-shadow: 0 18px 34px rgba(7,25,29,.16);
+    }
+    .album-meta {
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-start;
+      margin-top: -2px;
+    }
+    .album-state {
+      position: static;
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 14px;
+      border-radius: 16px;
+      background: rgba(21,52,58,.06);
+      color: var(--navy);
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .01em;
+      text-transform: none;
+      line-height: 1.5;
+      animation: albumStateIn .34s ease;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.42);
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+    .album-visual.is-switching .album-state {
+      animation: albumStateSwitch .34s ease;
+    }
+    .album-cycle-btn {
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(21,52,58,.12);
+      border-radius: 12px;
+      background: rgba(255,255,255,.9);
+      color: var(--teal-deep);
+      font: inherit;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 16px rgba(7,25,29,.12);
+      transition: transform .22s ease, background .22s ease, box-shadow .22s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .album-cycle-btn:hover,
+    .album-cycle-btn:focus-visible {
+      outline: none;
+      transform: translateY(-1px) scale(1.03);
+      background: #fff9e7;
+      box-shadow: 0 12px 22px rgba(7,25,29,.14);
+    }
+    .album-step {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 2;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(21,52,58,.08);
+      color: var(--gold-deep);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+    .album-progress {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(21,52,58,.08);
+      color: var(--gold-deep);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+    .album-caption {
+      margin: 0;
+      padding: 12px 14px;
+      border-radius: 16px;
+      border: 1px solid rgba(21,52,58,.07);
+      background: linear-gradient(180deg, rgba(250,252,252,.96), rgba(244,249,248,.94));
+      color: var(--muted);
+      font-size: .83rem;
+      line-height: 1.64;
+    }
+    .support-card {
+      padding: 24px;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,255,253,.95));
+      box-shadow: var(--shadow-md);
+      transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+    }
+    .support-card:hover,
+    .support-card:focus-within {
+      transform: translateY(-8px) rotateX(8deg);
+      box-shadow: 0 28px 64px rgba(7,25,29,.18);
+      border-color: rgba(255,215,0,.32);
+    }
+    .detail-list { display: grid; gap: 12px; }
+    .detail-row {
+      display: grid; grid-template-columns: 126px minmax(0,1fr); gap: 14px; padding-bottom: 12px;
+      border-bottom: 1px dashed rgba(21,52,58,.1);
+    }
+    .detail-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .detail-row span { color: var(--muted); font-size: .84rem; font-weight: 600; }
+    .detail-row strong { color: var(--navy); font-size: .96rem; line-height: 1.6; }
+    .accent {
+      display: inline-grid; place-items: center; width: 42px; height: 42px; margin-bottom: 14px;
+      border-radius: 14px; background: linear-gradient(180deg, rgba(255,215,0,.18), rgba(32,178,170,.14));
+      color: var(--teal-deep); font-size: .84rem; font-weight: 800; letter-spacing: .06em;
+    }
+    .mini-title { margin: 0 0 10px; color: var(--navy); font-size: 1.05rem; letter-spacing: -.02em; }
+    .mini-copy { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.72; }
+    .pill-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    .pill {
+      padding: 10px 14px; border-radius: 999px; background: rgba(32,178,170,.14);
+      color: var(--teal-deep); font-size: .82rem; font-weight: 700;
+    }
+    .timeline { display: grid; gap: 16px; }
+    .timeline-item { position: relative; padding-left: 26px; }
+    .timeline-item::before {
+      content: ""; position: absolute; top: 6px; left: 0; width: 11px; height: 11px; border-radius: 999px;
+      background: linear-gradient(180deg, var(--gold), var(--teal)); box-shadow: 0 0 0 7px rgba(255,215,0,.1);
+    }
+    .timeline-item::after {
+      content: ""; position: absolute; top: 22px; left: 5px; width: 1px; height: calc(100% + 10px);
+      background: linear-gradient(180deg, rgba(21,52,58,.18), transparent);
+    }
+    .timeline-item:last-child::after { display: none; }
+    .timeline-toggle {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      text-align: left;
+      cursor: pointer;
+      font: inherit;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .timeline-toggle strong {
+      display: block;
+      margin: 0;
+      color: var(--navy);
+      font-size: .98rem;
+      line-height: 1.4;
+      transition: color .24s ease;
+    }
+    .timeline-toggle:hover strong,
+    .timeline-toggle:focus-visible strong,
+    .timeline-item.is-active .timeline-toggle strong {
+      color: var(--teal-deep);
+    }
+    .timeline-toggle:focus-visible {
+      outline: none;
+    }
+    .timeline-arrow {
+      flex: 0 0 auto;
+      width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: rgba(21,52,58,.06);
+      color: var(--gold-deep);
+      font-size: .92rem;
+      font-weight: 800;
+      line-height: 1;
+      transition: transform .26s ease, background .26s ease, color .26s ease;
+    }
+    .timeline-item.is-active .timeline-arrow {
+      transform: rotate(45deg);
+      background: rgba(255,215,0,.16);
+      color: var(--teal-deep);
+    }
+    .timeline-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: .0;
+      transform: translateY(-4px);
+      transition: grid-template-rows .3s ease, opacity .3s ease, transform .3s ease;
+    }
+    .timeline-panel-inner {
+      overflow: hidden;
+    }
+    .timeline-item.is-active .timeline-panel {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .timeline-panel p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: .92rem;
+      line-height: 1.7;
+    }
+    .impact-stack {
+      display: grid;
+      gap: 18px;
+      align-content: start;
+    }
+    .social-impact-card {
+      padding: 22px;
+      border-radius: 28px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(247,253,251,.96));
+      box-shadow: var(--shadow-sm);
+      transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+    }
+    .social-impact-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.72;
+    }
+    .impact-points {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .impact-point {
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: rgba(255,255,255,.84);
+      color: var(--navy);
+      font-size: .9rem;
+      line-height: 1.64;
+      font-weight: 600;
+    }
+    .stage-shell {
+      margin-top: 26px;
+      display: grid;
+      gap: 18px;
+    }
+    .stage-layout {
+      position: relative;
+      min-height: 460px;
+      display: block;
+      isolation: isolate;
+    }
+    .stage-hint {
+      margin: 0 0 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px dashed rgba(21,52,58,.16);
+      background: rgba(255,255,255,.74);
+      color: var(--muted);
+      font-size: .86rem;
+      line-height: 1.65;
+      transition: opacity .24s ease, transform .24s ease;
+    }
+    .stage-hint.is-hidden {
+      opacity: 0;
+      transform: translateY(-4px);
+      pointer-events: none;
+    }
+    .stage-triggers {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+    .stage-trigger {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      border-radius: 26px;
+      min-height: 206px;
+      padding: 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,251,240,.96));
+      box-shadow: var(--shadow-md);
+      text-align: left;
+      cursor: pointer;
+      transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, background .28s ease, opacity .24s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .stage-trigger::before {
+      content: "";
+      position: absolute;
+      inset: auto -32px -52px auto;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,215,0,.16), transparent 68%);
+      pointer-events: none;
+      transition: transform .3s ease, opacity .3s ease;
+    }
+    .stage-trigger:focus-visible,
+    .stage-trigger:hover,
+    .stage-trigger.is-active {
+      outline: none;
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 26px 58px rgba(7,25,29,.18);
+      border-color: rgba(255,215,0,.3);
+      background: linear-gradient(180deg, rgba(255,251,233,.98), rgba(243,252,250,.95));
+    }
+    .stage-trigger:hover::before,
+    .stage-trigger:focus-visible::before,
+    .stage-trigger.is-active::before {
+      transform: scale(1.08);
+      opacity: .92;
+    }
+    .stage-trigger.stage-is-dimmed {
+      opacity: .42;
+      filter: saturate(.74);
+    }
+    .stage-trigger .accent {
+      position: relative;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 24px rgba(255,215,0,.12);
+    }
+    .stage-trigger strong {
+      display: block;
+      margin: 14px 0 8px;
+      color: var(--navy);
+      font-size: 1.02rem;
+      letter-spacing: -.02em;
+    }
+    .stage-trigger span {
+      display: block;
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.68;
+    }
+    .stage-trigger-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .stage-trigger-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: rgba(255,255,255,.86);
+      color: var(--teal-deep);
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 18px rgba(7,25,29,.08);
+      transition: transform .24s ease, background .24s ease, border-color .24s ease, color .24s ease;
+    }
+    .stage-trigger-cta::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--gold), var(--teal));
+      box-shadow: 0 0 0 4px rgba(255,215,0,.08);
+      flex-shrink: 0;
+    }
+    .stage-trigger-arrow {
+      display: inline-grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: rgba(255,255,255,.88);
+      color: var(--gold-deep);
+      font-size: 1rem;
+      font-weight: 800;
+      box-shadow: 0 10px 18px rgba(7,25,29,.08);
+      transition: transform .24s ease, background .24s ease, color .24s ease, border-color .24s ease;
+    }
+    .stage-trigger:hover .stage-trigger-cta,
+    .stage-trigger:focus-visible .stage-trigger-cta,
+    .stage-trigger.is-active .stage-trigger-cta {
+      background: #fff7de;
+      border-color: rgba(255,215,0,.24);
+      transform: translateY(-1px);
+    }
+    .stage-trigger:hover .stage-trigger-arrow,
+    .stage-trigger:focus-visible .stage-trigger-arrow,
+    .stage-trigger.is-active .stage-trigger-arrow {
+      transform: translateY(-1px) scale(1.04);
+      background: linear-gradient(180deg, rgba(255,251,233,.98), rgba(243,252,250,.95));
+      border-color: rgba(255,215,0,.26);
+      color: var(--teal-deep);
+    }
+    .stage-panels {
+      position: absolute;
+      inset: 0;
+      min-height: 0;
+      z-index: 6;
+      pointer-events: none;
+    }
+    .stage-panel {
+      position: absolute;
+      top: 4px;
+      opacity: 0;
+      pointer-events: none;
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr);
+      align-items: stretch;
+      gap: 20px;
+      padding: 22px;
+      border-radius: 30px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,255,253,.96));
+      box-shadow: 0 30px 70px rgba(7,25,29,.18);
+      transform: translateY(4px) scale(.965);
+      transition: transform .42s cubic-bezier(.2,.9,.2,1), opacity .32s ease;
+      z-index: 10;
+    }
+    .stage-media-stack {
+      display: grid;
+      grid-template-rows: minmax(216px, 1fr) minmax(150px, .72fr);
+      gap: 12px;
+      align-content: start;
+      min-width: 0;
+    }
+    .stage-panel.align-left {
+      left: 0;
+      width: 86%;
+      transform-origin: top left;
+    }
+    .stage-panel.align-center {
+      left: 2%;
+      width: 96%;
+      transform-origin: top center;
+    }
+    .stage-panel.align-right {
+      right: 0;
+      width: 86%;
+      transform-origin: top right;
+    }
+    .stage-panel.is-active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(2px) scale(1);
+    }
+    .stage-visual {
+      position: relative;
+      min-height: 216px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        linear-gradient(135deg, rgba(255,215,0,.24), rgba(32,178,170,.18)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,248,230,.88));
+    }
+    .stage-visual.has-image {
+      background: #edf3f1;
+    }
+    .stage-visual.stage-visual-secondary {
+      min-height: 150px;
+      border-radius: 18px;
+      background:
+        linear-gradient(135deg, rgba(32,178,170,.22), rgba(255,215,0,.14)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(240,252,250,.92));
+    }
+    .stage-visual::before {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border-radius: 18px;
+      border: 1px dashed rgba(21,52,58,.18);
+    }
+    .stage-visual::after {
+      content: attr(data-label);
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .stage-visual.stage-visual-secondary::after {
+      font-size: .82rem;
+      letter-spacing: .07em;
+    }
+    .stage-visual.has-image::after {
+      display: none;
+    }
+    .stage-visual.has-image::before {
+      inset: 12px;
+      border-radius: 18px;
+      border-color: rgba(255,255,255,.22);
+      z-index: 2;
+      pointer-events: none;
+    }
+    .stage-visual-image {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+      filter: saturate(1.04) contrast(1.03);
+    }
+    .stage-visual-image.is-contain {
+      object-fit: contain;
+      background: linear-gradient(180deg, rgba(245,249,248,.98), rgba(239,245,244,.96));
+      padding: 8px;
+    }
+    .stage-copy {
+      display: grid;
+      gap: 12px;
+      align-content: start;
+      min-width: 0;
+      padding-top: 2px;
+    }
+    .stage-copy h3 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 1.12rem;
+      line-height: 1.34;
+      letter-spacing: -.02em;
+    }
+    .stage-copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.68;
+    }
+    .stage-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: rgba(21,52,58,.06);
+      color: var(--teal-deep);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .stage-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .stage-close-btn {
+      border: 1px solid rgba(21,52,58,.12);
+      border-radius: 999px;
+      background: rgba(255,255,255,.9);
+      color: var(--teal-deep);
+      font: inherit;
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform .2s ease, background .2s ease, border-color .2s ease;
+      padding: 7px 12px;
+      flex-shrink: 0;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .stage-close-btn:hover,
+    .stage-close-btn:focus-visible {
+      outline: none;
+      transform: translateY(-1px);
+      background: #fff9e7;
+    }
+    .stage-notes {
+      display: grid;
+      gap: 10px;
+      margin-top: 2px;
+    }
+    .stage-note {
+      padding: 11px 13px;
+      border-radius: 15px;
+      background: rgba(21,52,58,.05);
+      border: 1px solid rgba(21,52,58,.08);
+      color: var(--navy);
+      font-size: .84rem;
+      line-height: 1.56;
+      font-weight: 600;
+    }
+    .value-map-shell {
+      margin-top: 26px;
+      display: grid;
+      gap: 18px;
+    }
+    .value-map {
+      --map-x: 50%;
+      --map-y: 50%;
+      --focus-glow: rgba(255,215,0,.16);
+      --focus-rim: rgba(32,178,170,.12);
+      position: relative;
+      min-height: 560px;
+      overflow: hidden;
+      border-radius: 34px;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        radial-gradient(circle at var(--map-x) var(--map-y), var(--focus-glow), transparent 18%),
+        radial-gradient(circle at 50% 50%, var(--focus-rim), transparent 34%),
+        radial-gradient(circle at 18% 18%, rgba(255,215,0,.18), transparent 24%),
+        radial-gradient(circle at 82% 76%, rgba(32,178,170,.16), transparent 24%),
+        linear-gradient(180deg, rgba(255,255,255,.98), rgba(245,252,251,.96));
+      box-shadow: var(--shadow-md);
+      transition: box-shadow .28s ease, background .28s ease;
+      will-change: background;
+    }
+    .value-map.is-engaged {
+      box-shadow: 0 26px 60px rgba(7,25,29,.14);
+    }
+    .value-map-spotlight {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at var(--map-x) var(--map-y), rgba(255,255,255,.44), transparent 10%),
+        radial-gradient(circle at var(--map-x) var(--map-y), rgba(32,178,170,.12), transparent 18%);
+      opacity: .86;
+      transition: opacity .24s ease;
+      z-index: 1;
+    }
+    .value-map::before,
+    .value-map::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      border-radius: 50%;
+      border: 1px solid rgba(32,178,170,.16);
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    .value-map::before {
+      width: 420px;
+      height: 420px;
+      animation: radarPulse 6s ease-in-out infinite;
+    }
+    .value-map::after {
+      width: 560px;
+      height: 560px;
+      border-color: rgba(255,215,0,.14);
+      animation: radarPulse 7.4s ease-in-out infinite reverse;
+    }
+    .map-lines {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: .62;
+    }
+    .map-lines .line-rel {
+      stroke-dasharray: 10 8;
+      animation: lineFlow 9s linear infinite, linePulse 3.6s ease-in-out infinite;
+      transition: stroke-opacity .24s ease, stroke-width .24s ease;
+      stroke-opacity: .58;
+    }
+    .map-lines .line-rel.is-highlight {
+      stroke-opacity: 1;
+      stroke-width: 4;
+    }
+    .map-lines .line-rel.is-soft-highlight {
+      stroke-opacity: .82;
+      stroke-width: 3.5;
+    }
+    .value-core {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: min(360px, 56%);
+      padding: 24px;
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(21,52,58,.98), rgba(27,74,81,.94));
+      color: #fdf6da;
+      box-shadow: 0 24px 56px rgba(7,25,29,.18);
+      transform: translate(-50%, -50%);
+      text-align: center;
+      z-index: 2;
+      transition: transform .28s ease, box-shadow .28s ease, background .28s ease;
+    }
+    .value-core.is-active {
+      transform: translate(-50%, -50%) scale(1.02);
+      box-shadow: 0 28px 66px rgba(7,25,29,.24);
+    }
+    .value-core-topline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.1);
+      color: #fff4cb;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .value-core h3 {
+      margin: 0 0 10px;
+      font-size: 1.42rem;
+      letter-spacing: -.03em;
+    }
+    .value-core p {
+      margin: 0;
+      color: rgba(255,255,255,.82);
+      line-height: 1.8;
+    }
+    .value-core-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .value-core-link {
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      color: #fdf6da;
+      font: inherit;
+      font-size: .78rem;
+      font-weight: 700;
+      padding: 8px 12px;
+      cursor: pointer;
+      transition: transform .22s ease, background .22s ease, border-color .22s ease, box-shadow .22s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .value-core-link:hover,
+    .value-core-link:focus-visible {
+      outline: none;
+      transform: translateY(-2px);
+      background: rgba(255,255,255,.14);
+      border-color: rgba(255,215,0,.24);
+      box-shadow: 0 12px 26px rgba(7,25,29,.16);
+    }
+    .value-core-link.is-current {
+      background: linear-gradient(180deg, rgba(255,215,0,.22), rgba(255,255,255,.16));
+      border-color: rgba(255,215,0,.38);
+      color: #fff6cf;
+    }
+    .value-node {
+      --node-lift: 0px;
+      --node-scale: 1;
+      --node-rx: 0deg;
+      --node-ry: 0deg;
+      position: absolute;
+      width: 210px;
+      padding: 18px;
+      border: 1px solid rgba(21,52,58,.08);
+      border-radius: 24px;
+      background: rgba(255,255,255,.94);
+      box-shadow: var(--shadow-sm);
+      text-align: left;
+      cursor: pointer;
+      transform: translateY(var(--node-lift)) rotateX(var(--node-rx)) rotateY(var(--node-ry)) scale(var(--node-scale));
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform .22s ease, box-shadow .24s ease, border-color .24s ease, background .24s ease;
+      z-index: 3;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .value-node::before {
+      content: "";
+      position: absolute;
+      inset: -10px;
+      border-radius: 30px;
+      background: radial-gradient(circle, rgba(255,215,0,.16), transparent 72%);
+      opacity: 0;
+      transform: scale(.84);
+      transition: opacity .24s ease, transform .28s ease;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .value-node::after {
+      content: "";
+      position: absolute;
+      inset: -6px;
+      border-radius: 28px;
+      border: 1px solid rgba(255,215,0,.0);
+      box-shadow: 0 0 0 rgba(255,215,0,0);
+      pointer-events: none;
+      transition: border-color .24s ease, box-shadow .24s ease;
+    }
+    .value-node:hover,
+    .value-node:focus-visible,
+    .value-node.is-active {
+      outline: none;
+      --node-lift: -6px;
+      --node-scale: 1.02;
+      box-shadow: 0 24px 54px rgba(7,25,29,.16);
+      border-color: rgba(255,215,0,.32);
+      background: linear-gradient(180deg, rgba(255,251,233,.98), rgba(242,252,250,.96));
+    }
+    .value-node.is-linked {
+      --node-lift: -3px;
+      --node-scale: 1.01;
+      border-color: rgba(32,178,170,.22);
+      box-shadow: 0 18px 40px rgba(7,25,29,.12);
+      background: linear-gradient(180deg, rgba(248,255,253,.98), rgba(242,252,250,.94));
+    }
+    .value-node.is-linked::after {
+      border-color: rgba(32,178,170,.2);
+      box-shadow: 0 0 0 4px rgba(32,178,170,.06);
+    }
+    .value-node.is-active::before {
+      opacity: 1;
+      transform: scale(1);
+      animation: nodeHalo 2.8s ease-in-out infinite;
+    }
+    .value-node.is-active::after {
+      border-color: rgba(255,215,0,.38);
+      box-shadow: 0 0 0 6px rgba(255,215,0,.08);
+    }
+    .value-node .accent {
+      transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+      transform: translateZ(18px);
+    }
+    .value-node.is-active .accent,
+    .value-node.is-linked .accent {
+      transform: translateZ(18px) scale(1.08);
+      box-shadow: 0 14px 28px rgba(255,215,0,.14);
+    }
+    .value-node strong {
+      display: block;
+      margin-top: 12px;
+      color: var(--navy);
+      font-size: 1rem;
+      letter-spacing: -.02em;
+    }
+    .value-node span {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: .88rem;
+      line-height: 1.65;
+    }
+    .node-religius { top: 9%; left: 5%; }
+    .node-gotong { top: 9%; right: 5%; }
+    .node-tanggung { top: 39%; left: 1%; }
+    .node-disiplin { top: 39%; right: 1%; }
+    .node-empati { bottom: 10%; left: 8%; }
+    .node-kepemimpinan { bottom: 10%; right: 8%; }
+    .value-overlay {
+      --overlay-arrow-left: 50%;
+      position: absolute;
+      z-index: 12;
+      width: min(300px, calc(100% - 24px));
+      padding: 14px 16px;
+      border-radius: 16px;
+      border: 1px solid rgba(21,52,58,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,251,239,.96));
+      box-shadow: 0 22px 40px rgba(7,25,29,.2);
+      pointer-events: none;
+      opacity: 0;
+      transform: translate(-50%, 10px) scale(.96);
+      transition: opacity .24s ease, transform .26s ease;
+    }
+    .value-overlay::after {
+      content: "";
+      position: absolute;
+      left: var(--overlay-arrow-left);
+      bottom: -7px;
+      width: 12px;
+      height: 12px;
+      border-right: 1px solid rgba(21,52,58,.12);
+      border-bottom: 1px solid rgba(21,52,58,.12);
+      background: rgba(255,251,239,.96);
+      transform: translateX(-50%) rotate(45deg);
+    }
+    .value-overlay.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0) scale(1);
+    }
+    .value-overlay strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--navy);
+      font-size: .96rem;
+      letter-spacing: -.01em;
+    }
+    .value-overlay p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .84rem;
+      line-height: 1.56;
+    }
+    .value-detail-panel {
+      padding: 22px 24px;
+      border-radius: 26px;
+      border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(249,255,253,.96));
+      box-shadow: var(--shadow-sm);
+    }
+    .value-detail-panel strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--navy);
+      font-size: 1.06rem;
+      letter-spacing: -.02em;
+    }
+    .value-detail-panel strong::before {
+      content: "Fokus Nilai";
+      display: inline-flex;
+      align-items: center;
+      margin-right: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(21,52,58,.08);
+      color: var(--teal-deep);
+      font-size: .68rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      vertical-align: middle;
+    }
+    .value-detail-panel p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .92rem;
+      line-height: 1.76;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 26px;
+    }
+    .gallery-card-button {
+      width: 100%;
+      padding: 18px;
+      border: 1px solid rgba(21,52,58,.08);
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,255,253,.96));
+      box-shadow: var(--shadow-md);
+      text-align: left;
+      cursor: pointer;
+      transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .gallery-card-button:hover,
+    .gallery-card-button:focus-visible {
+      outline: none;
+      transform: translateY(-8px) rotateX(8deg);
+      box-shadow: 0 26px 62px rgba(7,25,29,.16);
+      border-color: rgba(255,215,0,.3);
+    }
+    .gallery-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .gallery-icon {
+      display: inline-grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, rgba(255,215,0,.22), rgba(32,178,170,.16));
+      color: var(--teal-deep);
+      font-size: .84rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+    .gallery-step {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(21,52,58,.06);
+      color: var(--gold-deep);
+      font-size: .78rem;
+      font-weight: 700;
+    }
+    .gallery-view {
+      position: relative;
+      min-height: 190px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        linear-gradient(135deg, rgba(255,215,0,.24), rgba(32,178,170,.18)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,248,230,.88));
+    }
+    .gallery-view.has-image {
+      background: #eef4f2;
+    }
+    .gallery-view::before {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border-radius: 18px;
+      border: 1px dashed rgba(21,52,58,.18);
+      z-index: 2;
+      pointer-events: none;
+    }
+    .gallery-view.is-2 {
+      background:
+        linear-gradient(135deg, rgba(32,178,170,.28), rgba(255,215,0,.16)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(240,252,250,.92));
+    }
+    .gallery-view.is-3 {
+      background:
+        linear-gradient(135deg, rgba(255,215,0,.18), rgba(24,78,84,.2)),
+        linear-gradient(180deg, rgba(255,255,255,.96), rgba(247,248,255,.92));
+    }
+    .gallery-state {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 24px;
+    }
+    .gallery-view-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+      filter: saturate(1.03) contrast(1.02);
+    }
+    .gallery-view-media.is-portrait {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .gallery-view-backdrop {
+      position: absolute;
+      inset: -10px;
+      width: calc(100% + 20px);
+      height: calc(100% + 20px);
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+      filter: blur(18px) saturate(1.05) brightness(.86);
+      transform: scale(1.12);
+      opacity: .9;
+    }
+    .gallery-view-media.is-portrait::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.1), rgba(244,250,248,.24)),
+        radial-gradient(circle at center, rgba(255,255,255,.08), rgba(18,46,50,.12));
+      z-index: 1;
+    }
+    .gallery-view-portrait-frame {
+      position: absolute;
+      top: 10px;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(52%, 194px);
+      min-width: 144px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: rgba(255,255,255,.96);
+      box-shadow: 0 20px 44px rgba(7,25,29,.18);
+      border: 1px solid rgba(255,255,255,.65);
+      z-index: 2;
+    }
+    .gallery-view-portrait-image {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+      filter: saturate(1.03) contrast(1.02);
+    }
+    .gallery-view.has-image .gallery-state {
+      display: none;
+    }
+    .gallery-card-button h3 {
+      margin: 16px 0 8px;
+      color: var(--navy);
+      font-size: 1rem;
+      letter-spacing: -.02em;
+    }
+    .gallery-card-button p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.72;
+    }
+    .reflection-stack {
+      display: grid;
+      gap: 18px;
+      align-content: start;
+    }
+    .reflection-card {
+      position: relative;
+      padding: 24px;
+      border-radius: 30px;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        radial-gradient(circle at top right, rgba(255,215,0,.12), transparent 24%),
+        linear-gradient(145deg, rgba(17,60,65,.98), rgba(28,95,101,.92));
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .reflection-card::before {
+      content: "";
+      position: absolute;
+      inset: auto -40px -56px auto;
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,215,0,.14), transparent 68%);
+      pointer-events: none;
+    }
+    .reflection-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.12);
+      color: #fff2c2;
+      font-size: .74rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 22px rgba(7,25,29,.12);
+    }
+    .reflection-label::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #ffe27a, #6fd0c9);
+      box-shadow: 0 0 0 4px rgba(255,215,0,.08);
+      flex-shrink: 0;
+    }
+    .reflection-card h3 {
+      margin: 16px 0 10px;
+      color: #fff8df;
+      font-size: 1.3rem;
+      letter-spacing: -.03em;
+      line-height: 1.16;
+    }
+    .reflection-card p {
+      margin: 0;
+      color: rgba(255,255,255,.84);
+      font-size: .95rem;
+      line-height: 1.78;
+      max-width: 96%;
+    }
+    .quote-spotlight {
+      position: relative;
+      padding: 28px 24px;
+      border-radius: 30px;
+      border: 1px solid rgba(21,52,58,.08);
+      background:
+        radial-gradient(circle at top right, rgba(255,215,0,.16), transparent 20%),
+        radial-gradient(circle at bottom left, rgba(32,178,170,.12), transparent 24%),
+        linear-gradient(180deg, rgba(255,255,255,.98), rgba(249,253,252,.96));
+      box-shadow: 0 28px 58px rgba(7,25,29,.16);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .quote-spotlight::before {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border-radius: 22px;
+      border: 1px solid rgba(21,52,58,.07);
+      pointer-events: none;
+    }
+    .quote-mark {
+      position: absolute;
+      top: 10px;
+      left: 18px;
+      color: rgba(255,215,0,.22);
+      font-size: 5.4rem;
+      line-height: 1;
+      font-weight: 800;
+      pointer-events: none;
+    }
+    .quote-text {
+      position: relative;
+      margin: 30px 0 0;
+      color: var(--navy);
+      font-size: 1.08rem;
+      line-height: 1.82;
+      font-weight: 700;
+      letter-spacing: -.01em;
+    }
+    .reveal-list { display: grid; gap: 16px; perspective: 1400px; }
+    .reveal {
+      position: relative; display: block; width: 100%; min-height: 224px; padding: 0;
+      overflow: hidden;
+      border-radius: 30px;
+      border: 0; background: transparent; cursor: pointer; text-align: left; font: inherit; color: inherit;
+      transition: min-height .42s cubic-bezier(.2,.9,.2,1);
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .reveal.is-open { min-height: 318px; }
+    .reveal-media {
+      position: absolute; inset: 14px 14px auto; height: 214px; padding: 12px; z-index: 0;
+      visibility: hidden; pointer-events: none;
+      display: flex; align-items: stretch;
+      border-radius: 28px; border: 1px solid rgba(21,52,58,.1);
+      background: linear-gradient(180deg, rgba(255,251,239,.98), rgba(239,251,249,.94));
+      box-shadow: 0 22px 44px rgba(7,25,29,.14); transform: translateY(34px) scale(.97); opacity: 0;
+      transition: transform .42s cubic-bezier(.2,.9,.2,1), opacity .32s ease, visibility 0s linear .32s;
+    }
+    .reveal-photo {
+      position: relative; display: block; width: 100%; height: 100%; flex: 1; border-radius: 18px; overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(135deg, rgba(255,215,0,.22), rgba(32,178,170,.18)), linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,248,230,.88));
+    }
+    .reveal-photo.has-image {
+      background: #e9f0ef;
+    }
+    .reveal-photo.has-image::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(7,25,29,.04));
+    }
+    .reveal-photo.has-image::after {
+      display: none;
+    }
+    .reveal-photo::after {
+      content: attr(data-label); position: absolute; inset: 0; display: grid; place-items: center;
+      color: var(--navy); font-size: 1.02rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .reveal-photo-image {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 46%;
+      filter: saturate(1.04) contrast(1.03);
+    }
+    .reveal-front {
+      position: absolute; inset: auto 0 0; z-index: 1;
+      display: grid; grid-template-columns: 58px minmax(0,1fr) 42px; gap: 14px; align-items: center;
+      padding: 14px 18px; border-radius: 28px; border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,251,240,.95)); backdrop-filter: blur(8px); box-shadow: var(--shadow-md);
+      transition: transform .42s cubic-bezier(.2,.9,.2,1), box-shadow .24s ease, border-color .24s ease;
+    }
+    .reveal-icon {
+      display: grid; place-items: center; width: 58px; height: 58px; border-radius: 18px;
+      background: linear-gradient(180deg, rgba(255,215,0,.24), rgba(32,178,170,.18));
+      color: var(--teal-deep); font-size: .86rem; font-weight: 800; letter-spacing: .08em;
+    }
+    .reveal-copy strong { display: block; margin: 0 0 4px; color: var(--navy); font-size: 1rem; letter-spacing: -.02em; }
+    .reveal-copy span { display: block; color: var(--muted); font-size: .88rem; line-height: 1.58; }
+    .reveal-mark {
+      display: grid; place-items: center; width: 42px; height: 42px; border-radius: 14px;
+      background: rgba(21,52,58,.06); color: var(--gold-deep); font-size: 1.2rem; font-weight: 700;
+      transition: transform .24s ease, background .24s ease;
+    }
+    @media (hover: hover) {
+      .reveal:not(.is-open):hover .reveal-media,
+      .reveal:not(.is-open):focus-visible .reveal-media {
+        visibility: visible;
+        transform: translateY(18px) scale(.985);
+        opacity: .82;
+        transition-delay: 0s;
+      }
+      .reveal:not(.is-open):hover .reveal-front, .reveal:not(.is-open):focus-visible .reveal-front {
+        transform: translateY(-4px) rotateX(2deg); border-color: rgba(255,215,0,.24); box-shadow: 0 18px 38px rgba(7,25,29,.14);
+      }
+      .reveal:not(.is-open):hover .reveal-mark, .reveal:not(.is-open):focus-visible .reveal-mark { transform: translateY(-2px); background: rgba(255,215,0,.16); }
+    }
+    .reveal.is-open .reveal-media { visibility: visible; transform: translateY(0) scale(1); opacity: 1; transition-delay: 0s; }
+    .reveal.is-open .reveal-front { transform: translateY(0) rotateX(0); border-color: rgba(255,215,0,.32); box-shadow: 0 24px 54px rgba(7,25,29,.18); }
+    .reveal.is-open .reveal-mark { transform: rotate(90deg); background: rgba(255,215,0,.16); }
+    .story { padding: 0; overflow: hidden; }
+    .story-btn {
+      width: 100%; border: 0; background: transparent; cursor: pointer; text-align: left;
+      font: inherit; color: inherit; padding: 24px;
+    }
+    .story-head { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+    .story-tag {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 999px;
+      background: rgba(21,52,58,.06); color: var(--teal-deep); font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .story-head h3 { margin: 16px 0 8px; font-size: 1.18rem; letter-spacing: -.02em; }
+    .story-head p { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.74; }
+    .story-mark {
+      flex-shrink: 0; width: 46px; height: 46px; border-radius: 16px; display: grid; place-items: center;
+      background: rgba(255,215,0,.18); color: var(--gold-deep); font-size: 1.18rem; font-weight: 700; transition: transform .24s ease, background .24s ease;
+    }
+    .story-body { max-height: 0; overflow: hidden; padding: 0 24px; transition: max-height .36s ease, padding .36s ease; color: var(--muted); }
+    .story-body p { margin: 0 0 16px; line-height: 1.8; font-size: .94rem; }
+    .line {
+      padding: 12px 14px; margin-bottom: 10px; border-radius: 16px; background: rgba(21,52,58,.05);
+      border: 1px solid rgba(21,52,58,.08); color: var(--navy); font-size: .88rem; line-height: 1.6; font-weight: 600;
+    }
+    .story.is-open { transform: translateY(-6px); border-color: rgba(255,215,0,.28); box-shadow: 0 28px 64px rgba(7,25,29,.18); }
+    .story.is-open .story-body { max-height: 340px; padding-bottom: 24px; }
+    .story.is-open .story-mark { transform: rotate(45deg); background: rgba(32,178,170,.16); color: var(--teal-deep); }
+    .center-card {
+      margin-top: 26px; padding: 30px; border-radius: var(--radius-xl);
+      background: radial-gradient(circle at 30% 30%, rgba(255,215,0,.26), transparent 24%), linear-gradient(180deg, rgba(21,52,58,.98), rgba(27,74,81,.94));
+      color: #fdf6da; box-shadow: var(--shadow-md); text-align: center;
+    }
+    .center-card h3 { margin: 0 0 10px; font-size: 1.46rem; letter-spacing: -.03em; }
+    .center-card p { margin: 0; color: rgba(255,255,255,.82); line-height: 1.8; }
+    .gallery {
+      position: relative; min-height: 180px; border-radius: 24px; overflow: hidden;
+      border: 1px solid rgba(21,52,58,.08);
+      background: linear-gradient(135deg, rgba(255,215,0,.22), rgba(32,178,170,.18)), linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,248,230,.88));
+    }
+    .gallery::before { content: ""; position: absolute; inset: 16px; border-radius: 18px; border: 1px dashed rgba(21,52,58,.18); }
+    .gallery::after {
+      content: attr(data-label); position: absolute; inset: 0; display: grid; place-items: center;
+      color: var(--navy); font-size: 1rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .controls { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 26px; }
+    .ctrl {
+      border: 0; border-radius: 999px; padding: 14px 20px; min-width: 136px;
+      background: linear-gradient(180deg, rgba(21,52,58,.98), rgba(24,78,84,.94)); color: white;
+      font: inherit; font-weight: 700; cursor: pointer; box-shadow: var(--shadow-sm);
+      transition: transform .24s ease, opacity .24s ease, box-shadow .24s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .ctrl:hover:not(:disabled), .ctrl:focus-visible:not(:disabled) { outline: none; transform: translateY(-3px); box-shadow: 0 18px 42px rgba(7,25,29,.18); }
+    .ctrl:disabled { opacity: .42; cursor: not-allowed; box-shadow: none; }
+    .ctrl-mid { text-align: center; }
+    .ctrl-mid strong { display: block; color: var(--navy); font-size: .96rem; margin-bottom: 4px; }
+    .ctrl-mid span { color: var(--muted); font-size: .88rem; }
+    @keyframes twinkle { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.2); } }
+    @keyframes pageIn { from { opacity: 0; transform: translateY(24px) rotateX(8deg) scale(.985); } to { opacity: 1; transform: translateY(0) rotateX(0) scale(1); } }
+    @keyframes radarPulse {
+      0%, 100% { opacity: .28; transform: translate(-50%, -50%) scale(.98); }
+      50% { opacity: .52; transform: translate(-50%, -50%) scale(1.04); }
+    }
+    @keyframes lineFlow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 180; }
+    }
+    @keyframes linePulse {
+      0%, 100% { stroke-opacity: .48; }
+      50% { stroke-opacity: .9; }
+    }
+    @keyframes burstScatterFall {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(.28) rotate(0deg);
+      }
+      12% {
+        opacity: 1;
+      }
+      46% {
+        opacity: 1;
+        transform: translate(
+          calc(-50% + var(--spark-dx)),
+          calc(-50% + var(--spark-dy))
+        ) scale(1.14) rotate(var(--spark-rotate-a));
+      }
+      78% {
+        opacity: .58;
+        transform: translate(
+          calc(-50% + var(--spark-dx) + (var(--spark-drift) * .42)),
+          calc(-50% + var(--spark-dy) + (var(--spark-fall) * .48))
+        ) scale(.96) rotate(calc(var(--spark-rotate-a) + 18deg));
+      }
+      100% {
+        opacity: 0;
+        transform: translate(
+          calc(-50% + var(--spark-dx) + var(--spark-drift)),
+          calc(-50% + var(--spark-dy) + var(--spark-fall))
+        ) scale(.76) rotate(var(--spark-rotate-b));
+      }
+    }
+    @keyframes nodeHalo {
+      0%, 100% { opacity: .34; transform: scale(.94); }
+      50% { opacity: .78; transform: scale(1.05); }
+    }
+    @keyframes albumStateIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes albumStateSwitch {
+      0% { opacity: 0; transform: translateY(8px) scale(.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes albumPhotoIn {
+      from { opacity: 0; transform: translateY(10px) scale(.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (max-width: 1100px) {
+      .cover-grid, .grid-2, .profile-layout { grid-template-columns: 1fr; }
+      .grid-3, .gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .album-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .profile-grid {
+        grid-template-columns: 1fr;
+      }
+      .profile-grid .profile-layout {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+      .profile-grid .profile-portrait,
+      .profile-grid .profile-identity,
+      .profile-flow {
+        height: auto;
+      }
+      .profile-grid .profile-portrait {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+          "visual"
+          "side";
+        max-width: 100%;
+        gap: 14px;
+      }
+      .portrait-side {
+        padding: 0;
+      }
+      .profile-grid .profile-identity,
+      .profile-grid .detail-list,
+      .profile-grid .detail-row strong {
+        padding-right: 0;
+      }
+      .profile-grid .profile-portrait-visual {
+        min-height: 360px;
+        max-width: none;
+        justify-self: stretch;
+      }
+      .stage-panel.align-left,
+      .stage-panel.align-center,
+      .stage-panel.align-right {
+        width: 94%;
+        left: 3%;
+        right: auto;
+      }
+      .value-map { min-height: 700px; }
+      .node-tanggung { top: 34%; left: 4%; }
+      .node-disiplin { top: 34%; right: 4%; }
+    }
+    @media (max-width: 860px) {
+      :root { --header-height: 136px; }
+      .masthead {
+        background: linear-gradient(180deg, rgba(255, 251, 241, 0.97), rgba(255, 250, 244, 0.9));
+      }
+      .masthead-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        min-height: auto;
+        padding: 10px 14px 8px;
+        gap: 8px;
+      }
+      .brand {
+        width: 100%;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .logo-row { gap: 8px; }
+      .brand-copy p {
+        font-size: .68rem;
+        letter-spacing: .1em;
+      }
+      .brand-copy h1 {
+        font-size: .96rem;
+        line-height: 1.22;
+      }
+      .brand-copy span {
+        font-size: .78rem;
+        line-height: 1.36;
+      }
+      .header-side {
+        width: 100%;
+        display: grid;
+        justify-items: start;
+        gap: 6px;
+      }
+      .page-badge {
+        padding: 8px 12px;
+        font-size: .72rem;
+      }
+      .page-caption { font-size: .78rem; }
+      .chapter-nav {
+        padding: 8px 14px 10px;
+        gap: 8px;
+      }
+      .chapter-btn {
+        padding: 8px 12px;
+        font-size: .74rem;
+      }
+      .book-shell { padding: 18px 14px 70px; }
+      .page-frame {
+        padding: 20px 18px;
+        border-radius: 30px;
+      }
+      .page-frame::before {
+        top: -54px;
+        right: -44px;
+        width: 170px;
+        height: 170px;
+      }
+      .page-frame::after {
+        left: -54px;
+        bottom: -84px;
+        width: 170px;
+        height: 170px;
+      }
+      .watermark {
+        width: 88px;
+        right: 14px;
+        bottom: 12px;
+      }
+      .page-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+      .chip {
+        padding: 8px 12px;
+        font-size: .74rem;
+        letter-spacing: .06em;
+      }
+      .counter {
+        font-size: .8rem;
+        line-height: 1.5;
+      }
+      .card { padding: 22px; }
+      .dark-card { padding: 20px; }
+      .title {
+        font-size: clamp(1.78rem, 7vw, 2.2rem);
+        line-height: 1.06;
+      }
+      .subtitle {
+        font-size: .92rem;
+        line-height: 1.62;
+      }
+      .cover-grid { gap: 16px; }
+      .hero-card::after {
+        width: 116px;
+        height: 116px;
+        top: 20px;
+        right: 20px;
+      }
+      .cover-copy {
+        max-width: none;
+        margin-top: 82px;
+        padding: 20px;
+        border-radius: 24px;
+      }
+      .cover-copy h2 {
+        font-size: clamp(2.08rem, 9vw, 2.7rem);
+      }
+      .cover-copy p {
+        line-height: 1.72;
+      }
+      .info-stack { gap: 10px; }
+      .info-box {
+        padding: 14px 16px;
+        border-radius: 18px;
+      }
+      .info-box span { font-size: .72rem; }
+      .info-box strong {
+        font-size: .92rem;
+        line-height: 1.5;
+      }
+      .grid-3, .gallery-grid { grid-template-columns: 1fr; }
+      .album-grid { grid-template-columns: 1fr; }
+      .leadership-column,
+      .support-stack,
+      .impact-stack,
+      .reflection-stack,
+      .value-map-shell,
+      .stage-shell {
+        gap: 14px;
+      }
+      .support-card,
+      .social-impact-card,
+      .value-detail-panel,
+      .gallery-card-button {
+        padding: 18px;
+      }
+      .timeline { gap: 12px; }
+      .timeline-item { padding-left: 24px; }
+      .timeline-toggle strong {
+        font-size: .94rem;
+        line-height: 1.38;
+      }
+      .timeline-panel p {
+        font-size: .88rem;
+        line-height: 1.66;
+      }
+      .impact-point {
+        padding: 12px 14px;
+        font-size: .84rem;
+      }
+      .controls {
+        flex-wrap: wrap;
+        gap: 10px 12px;
+        margin-top: 22px;
+        padding: 12px;
+        border-radius: 26px;
+        background: rgba(255,255,255,.7);
+        border: 1px solid rgba(21,52,58,.08);
+        box-shadow: 0 16px 34px rgba(7,25,29,.08);
+        backdrop-filter: blur(12px);
+      }
+      .ctrl {
+        flex: 1 1 calc(50% - 6px);
+        min-width: 0;
+        padding: 13px 16px;
+      }
+      .ctrl-mid {
+        width: 100%;
+        order: -1;
+        padding: 0 4px;
+      }
+      .ctrl-mid strong { font-size: .92rem; }
+      .ctrl-mid span {
+        font-size: .8rem;
+        line-height: 1.5;
+      }
+      .stage-triggers { grid-template-columns: 1fr; }
+      .stage-layout { min-height: auto; }
+      .stage-panels { min-height: auto; position: static; }
+      .stage-hint {
+        margin-bottom: 10px;
+        padding: 10px 12px;
+        font-size: .8rem;
+        line-height: 1.55;
+      }
+      .stage-panel {
+        position: relative;
+        top: auto;
+        left: auto !important;
+        right: auto !important;
+        width: auto !important;
+        transform: none !important;
+        display: none;
+        opacity: 1;
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 15px;
+        border-radius: 22px;
+      }
+      .stage-panel.is-active { display: grid; }
+      .stage-trigger.stage-is-dimmed { opacity: 1; filter: none; }
+      .stage-trigger {
+        min-height: 144px;
+        padding: 14px;
+      }
+      .stage-trigger strong {
+        font-size: .98rem;
+        line-height: 1.34;
+      }
+      .stage-trigger span {
+        font-size: .86rem;
+        line-height: 1.58;
+      }
+      .stage-trigger-foot {
+        margin-top: 14px;
+      }
+      .stage-trigger-cta {
+        padding: 7px 11px;
+        font-size: .68rem;
+      }
+      .stage-trigger-arrow {
+        width: 36px;
+        height: 36px;
+        border-radius: 12px;
+      }
+      .stage-media-stack {
+        grid-template-rows: minmax(184px, 1fr) minmax(116px, .66fr);
+        gap: 10px;
+      }
+      .stage-visual { min-height: 184px; }
+      .stage-visual.stage-visual-secondary { min-height: 116px; }
+      .stage-head {
+        flex-wrap: wrap;
+        align-items: flex-start;
+      }
+      .stage-meta {
+        font-size: .72rem;
+        padding: 8px 11px;
+      }
+      .stage-copy h3 {
+        font-size: 1.04rem;
+        line-height: 1.34;
+      }
+      .stage-copy p {
+        font-size: .86rem;
+        line-height: 1.62;
+      }
+      .stage-notes {
+        gap: 8px;
+      }
+      .stage-note {
+        padding: 10px 12px;
+        font-size: .8rem;
+        line-height: 1.54;
+      }
+      .quote-spotlight {
+        padding: 24px 18px 18px;
+      }
+      .reflection-card {
+        padding: 20px 18px;
+      }
+      .reflection-card h3 {
+        font-size: 1.12rem;
+      }
+      .quote-mark {
+        top: 4px;
+        left: 14px;
+        font-size: 4.2rem;
+      }
+      .quote-text {
+        margin-top: 26px;
+        font-size: .96rem;
+        line-height: 1.74;
+      }
+      .value-map {
+        min-height: auto;
+        padding: 16px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .value-map-spotlight { display: none; }
+      .map-lines { display: none; }
+      .value-overlay {
+        position: static;
+        width: 100%;
+        transform: none;
+        opacity: 1;
+        margin-top: 6px;
+        display: none;
+        pointer-events: auto;
+        grid-column: 1 / -1;
+      }
+      .value-overlay::after { display: none; }
+      .value-overlay.is-visible { display: block; }
+      .value-core,
+      .value-node {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        transform: none;
+      }
+      .value-core {
+        order: -1;
+        grid-column: 1 / -1;
+        width: 100%;
+        padding: 20px 18px;
+      }
+      .value-core h3 { font-size: 1.24rem; }
+      .value-core p {
+        font-size: .88rem;
+        line-height: 1.68;
+      }
+      .value-core-links { justify-content: flex-start; }
+      .value-node {
+        padding: 16px;
+        border-radius: 20px;
+      }
+      .value-node strong {
+        font-size: .94rem;
+        line-height: 1.34;
+      }
+      .value-node span {
+        font-size: .82rem;
+        line-height: 1.54;
+      }
+      .value-detail-panel {
+        padding: 18px;
+        border-radius: 22px;
+      }
+      .value-detail-panel strong {
+        font-size: 1rem;
+      }
+      .value-detail-panel p {
+        font-size: .86rem;
+        line-height: 1.64;
+      }
+      .gallery-grid {
+        gap: 14px;
+      }
+      .gallery-card-button h3 {
+        margin: 14px 0 6px;
+        font-size: .98rem;
+      }
+      .gallery-card-button p {
+        font-size: .84rem;
+        line-height: 1.62;
+      }
+      .gallery-view {
+        min-height: 176px;
+        border-radius: 22px;
+      }
+      .gallery-view::before {
+        inset: 12px;
+        border-radius: 16px;
+      }
+      .gallery-view-portrait-frame {
+        width: min(58%, 186px);
+        min-width: 136px;
+      }
+      .page[data-title="Profil dan Gambaran Ramadan"] .page-frame {
+        min-height: auto;
+      }
+      .profile-grid > .card {
+        height: auto;
+      }
+      .profile-flow {
+        height: auto;
+        grid-template-rows: auto;
+      }
+      .page[data-title="Profil dan Gambaran Ramadan"] .profile-flow > .grid-3 {
+        gap: 12px;
+      }
+      .page[data-title="Profil dan Gambaran Ramadan"] .profile-flow > .grid-3 > .card {
+        padding: 18px 18px 16px;
+      }
+    }
+    @media (max-width: 640px) {
+      :root { --header-height: 122px; }
+      .logo-pgsd { width: 106px; height: 58px; }
+      .logo-class { width: 54px; height: 54px; }
+      .logo-upi { width: 34px; height: 34px; }
+      .masthead-inner {
+        padding: 8px 12px 8px;
+      }
+      .brand {
+        gap: 8px;
+      }
+      .logo-row {
+        width: 100%;
+        gap: 6px;
+      }
+      .brand-copy p { display: none; }
+      .brand-copy h1 { font-size: .84rem; line-height: 1.24; }
+      .brand-copy span { font-size: .7rem; line-height: 1.34; }
+      .page-badge {
+        font-size: .68rem;
+        padding: 7px 10px;
+      }
+      .page-caption {
+        font-size: .74rem;
+        line-height: 1.32;
+      }
+      .chapter-nav {
+        padding: 6px 12px 10px;
+        gap: 7px;
+      }
+      .chapter-btn {
+        padding: 7px 11px;
+        font-size: .72rem;
+      }
+      .book-shell { padding: 16px 12px 64px; }
+      .page-frame {
+        padding: 18px 14px;
+        border-radius: 26px;
+      }
+      .page-frame::before {
+        top: -42px;
+        right: -30px;
+        width: 132px;
+        height: 132px;
+      }
+      .page-frame::after {
+        left: -38px;
+        bottom: -62px;
+        width: 138px;
+        height: 138px;
+      }
+      .watermark {
+        width: 72px;
+        right: 10px;
+        bottom: 8px;
+      }
+      .chip {
+        font-size: .68rem;
+        padding: 7px 10px;
+        gap: 8px;
+      }
+      .counter {
+        font-size: .76rem;
+      }
+      .card { padding: 18px; }
+      .dark-card { padding: 18px; }
+      .detail-row { grid-template-columns: 1fr; gap: 6px; }
+      .cover-copy h2 { font-size: clamp(1.9rem, 10vw, 2.36rem); }
+      .hero-card::after { width: 98px; height: 98px; top: 18px; right: 14px; }
+      .cover-copy {
+        margin-top: 66px;
+        padding: 18px;
+        border-radius: 22px;
+      }
+      .cover-copy p {
+        font-size: .88rem;
+        line-height: 1.62;
+      }
+      .info-stack { gap: 8px; }
+      .info-box {
+        padding: 12px 14px;
+        border-radius: 16px;
+      }
+      .info-box strong {
+        font-size: .88rem;
+      }
+      .profile-grid .profile-portrait {
+        padding: 12px;
+        gap: 12px;
+      }
+      .profile-grid .profile-portrait-visual {
+        min-height: 284px;
+        max-width: none;
+        justify-self: stretch;
+        border-radius: 24px;
+      }
+      .portrait-side {
+        gap: 12px;
+        padding: 0;
+      }
+      .portrait-badge {
+        padding: 9px 14px;
+        font-size: .78rem;
+      }
+      .portrait-caption {
+        padding: 14px;
+        border-radius: 18px;
+        font-size: .82rem;
+        line-height: 1.62;
+      }
+      .profile-grid .detail-list {
+        padding: 14px;
+        border-radius: 20px;
+      }
+      .profile-grid .detail-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        padding-bottom: 10px;
+      }
+      .profile-grid .detail-row span {
+        font-size: .74rem;
+      }
+      .profile-grid .detail-row strong {
+        font-size: .92rem;
+        line-height: 1.46;
+      }
+      .profile-intro-head h3 {
+        font-size: 1.14rem;
+      }
+      .profile-intro-card p {
+        font-size: .88rem;
+        line-height: 1.68;
+      }
+      .profile-intro-foot {
+        gap: 8px;
+      }
+      .profile-intro-foot span {
+        font-size: .72rem;
+        padding: 7px 10px;
+      }
+      .page[data-title="Profil dan Gambaran Ramadan"] .profile-flow > .grid-3 .mini-title {
+        margin: 12px 0 8px;
+        font-size: 1rem;
+      }
+      .page[data-title="Profil dan Gambaran Ramadan"] .profile-flow > .grid-3 .mini-copy {
+        font-size: .84rem;
+        line-height: 1.56;
+      }
+      .support-card { padding: 18px; }
+      .album-single { padding: 12px; }
+      .album-visual {
+        min-height: 236px;
+        padding: 10px;
+      }
+      .album-photo-card { min-height: 196px; }
+      .timeline-item { padding-left: 22px; }
+      .timeline-toggle strong {
+        font-size: .92rem;
+      }
+      .timeline-panel p {
+        font-size: .84rem;
+        line-height: 1.6;
+      }
+      .reveal { min-height: 210px; }
+      .reveal.is-open { min-height: 286px; }
+      .reveal-media {
+        inset: 12px 12px auto;
+        height: 186px;
+        padding: 10px;
+      }
+      .reveal-front { grid-template-columns: 54px minmax(0,1fr); }
+      .reveal-mark { display: none; }
+      .reveal-front {
+        padding: 14px 14px;
+        gap: 12px;
+      }
+      .reveal-icon {
+        width: 54px;
+        height: 54px;
+        border-radius: 16px;
+      }
+      .reveal-copy strong {
+        font-size: .96rem;
+      }
+      .reveal-copy span {
+        font-size: .84rem;
+        line-height: 1.54;
+      }
+      .stage-layout { gap: 12px; }
+      .stage-trigger {
+        min-height: 134px;
+        padding: 12px;
+        border-radius: 22px;
+      }
+      .stage-panel {
+        padding: 14px;
+        border-radius: 20px;
+      }
+      .stage-media-stack {
+        grid-template-rows: minmax(170px, 1fr) minmax(108px, .64fr);
+      }
+      .stage-visual { min-height: 170px; }
+      .stage-visual.stage-visual-secondary { min-height: 108px; }
+      .stage-close-btn {
+        padding: 7px 11px;
+        font-size: .72rem;
+      }
+      .stage-copy h3 {
+        font-size: .98rem;
+      }
+      .stage-copy p {
+        font-size: .84rem;
+      }
+      .stage-note {
+        font-size: .78rem;
+      }
+      .value-map {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 14px;
+        border-radius: 26px;
+      }
+      .value-core,
+      .value-overlay { grid-column: auto; }
+      .value-core {
+        padding: 18px 16px;
+        border-radius: 24px;
+      }
+      .value-core-topline {
+        margin-bottom: 12px;
+        font-size: .68rem;
+      }
+      .value-core h3 {
+        font-size: 1.14rem;
+      }
+      .value-core p {
+        font-size: .84rem;
+        line-height: 1.58;
+      }
+      .value-core-links {
+        gap: 8px;
+      }
+      .value-core-link {
+        padding: 8px 10px;
+        font-size: .68rem;
+      }
+      .value-node {
+        padding: 14px;
+      }
+      .value-node strong {
+        font-size: .9rem;
+      }
+      .value-node span {
+        font-size: .8rem;
+        line-height: 1.48;
+      }
+      .value-detail-panel {
+        padding: 16px;
+        border-radius: 20px;
+      }
+      .gallery-card-button {
+        padding: 14px;
+        border-radius: 24px;
+      }
+      .gallery-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+      }
+      .gallery-step {
+        padding: 7px 10px;
+        font-size: .72rem;
+      }
+      .gallery-view {
+        min-height: 166px;
+        border-radius: 20px;
+      }
+      .gallery-view-portrait-frame {
+        width: min(64%, 170px);
+        min-width: 128px;
+        top: 12px;
+        bottom: 12px;
+      }
+      .reflection-card,
+      .quote-spotlight {
+        border-radius: 24px;
+      }
+      .reflection-card {
+        padding: 18px 16px;
+      }
+      .reflection-card h3 {
+        font-size: 1.04rem;
+        line-height: 1.24;
+      }
+      .reflection-card p {
+        font-size: .84rem;
+        line-height: 1.62;
+        max-width: none;
+      }
+      .quote-spotlight {
+        padding: 20px 16px 16px;
+      }
+      .quote-mark {
+        left: 12px;
+        font-size: 3.9rem;
+      }
+      .quote-text {
+        margin-top: 22px;
+        font-size: .92rem;
+        line-height: 1.66;
+      }
+      .controls {
+        gap: 8px 10px;
+        padding: 10px;
+        border-radius: 22px;
+      }
+      .ctrl {
+        padding: 12px 14px;
+        font-size: .9rem;
+      }
+      .ctrl-mid strong {
+        font-size: .88rem;
+      }
+      .ctrl-mid span {
+        font-size: .76rem;
+      }
+    }
+    @media (max-width: 420px) {
+      :root { --header-height: 116px; }
+      .masthead-inner {
+        padding: 8px 10px 8px;
+      }
+      .logo-pgsd { width: 96px; height: 54px; }
+      .logo-class { width: 50px; height: 50px; }
+      .logo-upi { width: 30px; height: 30px; }
+      .brand-copy h1 { font-size: .8rem; }
+      .brand-copy span { font-size: .68rem; }
+      .chapter-nav {
+        padding-inline: 10px;
+      }
+      .chapter-btn {
+        padding: 7px 10px;
+        font-size: .7rem;
+      }
+      .book-shell {
+        padding-inline: 10px;
+      }
+      .page-frame {
+        padding: 16px 12px;
+      }
+      .title {
+        font-size: clamp(1.58rem, 8.6vw, 1.92rem);
+      }
+      .subtitle {
+        font-size: .86rem;
+        line-height: 1.54;
+      }
+      .cover-copy {
+        margin-top: 60px;
+        padding: 16px;
+      }
+      .cover-copy h2 {
+        font-size: clamp(1.76rem, 10.5vw, 2.08rem);
+      }
+      .info-box strong,
+      .mini-copy,
+      .stage-copy p,
+      .timeline-panel p,
+      .gallery-card-button p,
+      .reflection-card p,
+      .quote-text {
+        font-size: .82rem;
+      }
+      .profile-grid .profile-portrait-visual {
+        min-height: 250px;
+      }
+      .album-visual {
+        min-height: 212px;
+      }
+      .stage-visual { min-height: 156px; }
+      .stage-visual.stage-visual-secondary { min-height: 96px; }
+      .gallery-view {
+        min-height: 154px;
+      }
+      .gallery-view-portrait-frame {
+        width: min(68%, 162px);
+      }
+    }
+    @media (hover: none) and (pointer: coarse) {
+      .card:hover,
+      .card:focus-within,
+      .tilt:hover,
+      .tilt:focus-within,
+      .support-card:hover,
+      .support-card:focus-within,
+      .gallery-card-button:hover,
+      .gallery-card-button:focus-visible {
+        transform: none;
+        box-shadow: var(--shadow-md);
+      }
+      .stage-trigger:hover,
+      .stage-trigger:focus-visible {
+        transform: none;
+        box-shadow: var(--shadow-md);
+        border-color: rgba(21,52,58,.08);
+        background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(255,251,240,.96));
+      }
+      .stage-trigger:hover::before,
+      .stage-trigger:focus-visible::before {
+        transform: none;
+        opacity: 1;
+      }
+      .profile-intro-card:hover::before,
+      .profile-intro-card:focus-within::before,
+      .profile-intro-card:hover::after,
+      .profile-intro-card:focus-within::after,
+      .profile-intro-card:hover p,
+      .profile-intro-card:focus-within p {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <div class="logo-row">
+          <div class="logo-frame logo-pgsd"><img src="logo%20upi%20pgsd.jpg" alt="Logo PGSD UPI Kampus Sumedang"></div>
+          <div class="logo-frame logo-upi"><img src="logo%20upi.png" alt="Logo Universitas Pendidikan Indonesia"></div>
+          <div class="logo-frame logo-class"><img src="Logo%20Kelas.png" alt="Logo Kelas 4A"></div>
+        </div>
+        <div class="brand-copy">
+          <p>Laporan Kegiatan Ramadan Interaktif</p>
+          <h1>Pembelajaran PKN di SD - PGSD Kampus Sumedang</h1>
+          <span>Mochamad Fadhillah Yusup Fauzan - NIM 2403827 - Kelas 4A</span>
+        </div>
+      </div>
+      <div class="header-side">
+        <div class="page-badge">Halaman Aktif <strong id="pageCounter">01</strong></div>
+        <div class="page-caption" id="pageLabel">Cover Laporan</div>
+      </div>
+    </div>
+    <div class="chapter-wrap">
+      <div class="chapter-nav">
+        <button class="chapter-btn is-active" type="button" data-page="0"><span>01</span>Cover</button>
+        <button class="chapter-btn" type="button" data-page="1"><span>02</span>Profil</button>
+        <button class="chapter-btn" type="button" data-page="2"><span>03</span>Kepemimpinan</button>
+        <button class="chapter-btn" type="button" data-page="3"><span>04</span>Aksi Sosial</button>
+        <button class="chapter-btn" type="button" data-page="4"><span>05</span>Keagamaan</button>
+        <button class="chapter-btn" type="button" data-page="5"><span>06</span>Nilai PPKn</button>
+        <button class="chapter-btn" type="button" data-page="6"><span>07</span>Penutup</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="book-shell">
+    <section class="page is-active" data-title="Cover Laporan">
+      <div class="page-frame hero-card">
+        <img class="watermark" src="logo%20upi.png" alt="" aria-hidden="true">
+        <div class="page-meta">
+          <div class="chip"><img src="logo%20upi.png" alt="">Halaman 01 - Cover</div>
+          <div class="counter">Laporan berbasis web interaktif</div>
+        </div>
+        <div class="cover-grid">
+          <article class="card tilt cover-main">
+            <div class="tag">Ramadan - Kreativitas - Nilai PPKn</div>
+            <div class="cover-copy">
+              <h2>Laporan Kegiatan Ramadan Interaktif</h2>
+              <p>Laporan ini menampilkan pengalaman Ramadan yang telah saya jalani sebagai ruang pembentukan karakter, kepemimpinan, kepedulian sosial, dan penguatan nilai Pendidikan Pancasila dan Kewarganegaraan dengan penyajian visual yang lebih kreatif dan profesional.</p>
+            </div>
+          </article>
+          <aside class="card tilt cover-side">
+            <div class="hero-logos">
+              <div class="logo-frame logo-pgsd"><img src="logo%20upi%20pgsd.jpg" alt="Logo PGSD UPI Kampus Sumedang"></div>
+              <div class="logo-frame logo-class"><img src="Logo%20Kelas.png" alt="Logo Kelas 4A"></div>
+            </div>
+            <div class="info-stack" style="margin-top:18px;">
+              <div class="info-box"><span>Disusun oleh</span><strong>Mochamad Fadhillah Yusup Fauzan</strong></div>
+              <div class="info-box"><span>Identitas akademik</span><strong>NIM 2403827 - Kelas 4A - Prodi PGSD</strong></div>
+              <div class="info-box"><span>Institusi</span><strong>Universitas Pendidikan Indonesia, Kampus Sumedang</strong></div>
+              <div class="info-box"><span>Arah laporan</span><strong>Dokumen website yang menonjolkan interaksi, kedalaman visual, dan kreativitas presentasi untuk pengumpulan tugas dosen.</strong></div>
+              <div class="info-box"><span>Mata kuliah</span><strong>GD221 - Pembelajaran PKN di SD</strong></div>
+              <div class="info-box"><span>Informasi perkuliahan</span><strong>4 SKS - Dr. Nurdinah Hanifah, M.Pd. - 2025/2026 Genap</strong></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Profil dan Gambaran Ramadan">
+      <div class="page-frame">
+        <img class="watermark" src="logo%20upi.png" alt="" aria-hidden="true">
+        <div class="page-meta">
+          <div class="chip"><img src="logo%20upi.png" alt="">Halaman 02 - Profil</div>
+          <div class="counter">Identitas pribadi dan orientasi kegiatan</div>
+        </div>
+        <h2 class="title">Profil Singkat dan Orientasi Kegiatan</h2>
+        <p class="subtitle">Ramadan saya jalani sebagai momentum untuk menata disiplin diri, melatih kepemimpinan di ruang publik, menguatkan kepedulian sosial, dan menumbuhkan kepekaan sebagai mahasiswa PGSD yang sedang mempersiapkan diri menjadi pendidik berkarakter.</p>
+        <div class="grid-2 profile-grid">
+          <article class="card tilt">
+            <div class="profile-layout">
+              <div class="profile-portrait">
+                <div class="profile-portrait-visual" id="profilePortraitVisual">
+                  <img class="profile-portrait-image" id="profilePortraitImage" src="" alt="">
+                  <div class="portrait-initials" id="profileInitials">MF</div>
+                </div>
+                <div class="portrait-side">
+                  <div class="portrait-badge">Karakter Pribadi</div>
+                  <p class="portrait-caption" id="profilePortraitNote">Saya memandang diri sebagai pribadi yang percaya diri, ambisius, dan kritis. Saya terbiasa bekerja secara terstruktur, membaca kebutuhan kegiatan dengan cermat, serta tidak mudah puas pada hasil yang biasa saja. Dalam setiap tanggung jawab, saya berusaha hadir dengan inisiatif, ketegasan, dan kemauan untuk mendorong pekerjaan berjalan lebih terarah dan matang.</p>
+                </div>
+              </div>
+              <div class="profile-identity">
+                <div class="profile-identity-head">
+                  <h3 class="mini-title">Identitas Laporan</h3>
+                  <p>Bagian ini memuat ringkasan identitas akademik dan posisi saya sebagai mahasiswa PGSD dalam laporan kegiatan Ramadan.</p>
+                </div>
+                <div class="detail-list">
+                  <div class="detail-row"><span>Nama</span><strong>Mochamad Fadhillah Yusup Fauzan</strong></div>
+                  <div class="detail-row"><span>NIM</span><strong>2403827</strong></div>
+                  <div class="detail-row"><span>Kelas</span><strong>4A</strong></div>
+                  <div class="detail-row"><span>Program Studi</span><strong>Pendidikan Guru Sekolah Dasar</strong></div>
+                  <div class="detail-row"><span>Institusi</span><strong>UPI Kampus Sumedang</strong></div>
+                  <div class="detail-row"><span>Mata Kuliah</span><strong>Pembelajaran PKN di SD</strong></div>
+                  <div class="detail-row"><span>Dosen Pengampu</span><strong>Ibu Dr. Nurdinah Hanifah, M.Pd.</strong></div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <div class="flow profile-flow">
+            <article class="dark-card tilt profile-intro-card">
+              <div class="profile-intro-head">
+                <span class="profile-intro-kicker">Gambaran Umum</span>
+                <h3>Peran saya selama Ramadan</h3>
+              </div>
+              <p>Dalam pelaksanaan Ramadan, saya berupaya tidak hanya menjalankan ibadah secara personal, tetapi juga hadir dalam ruang masyarakat, lingkungan kampung, dan aktivitas kampus yang aktif. Peran sebagai MC pada kegiatan Nuzulul Quran di kampung, kepanitiaan Ramadhan Recharge Vol. 2 di kampus, aksi sosial Ramadan, serta pembiasaan ibadah menjadi bentuk konkret penguatan nilai religius, gotong royong, tanggung jawab, dan empati sosial.</p>
+              <div class="profile-intro-foot">
+                <span>Ruang kampung</span>
+                <span>Ruang kampus</span>
+                <span>Ruang ibadah</span>
+              </div>
+            </article>
+            <div class="grid-3" style="margin-top:0;">
+              <article class="card tilt"><div class="accent">MC</div><h3 class="mini-title">Peran publik di masyarakat</h3><p class="mini-copy">Melatih percaya diri dan komunikasi formal saat memandu kegiatan Nuzulul Quran di kampung saya.</p></article>
+              <article class="card tilt"><div class="accent">RC</div><h3 class="mini-title">Koordinasi kegiatan</h3><p class="mini-copy">Ramadhan Recharge Vol. 2 memperkuat pengalaman koordinasi, organisasi, dan kolaborasi saya di kampus.</p></article>
+              <article class="card tilt"><div class="accent">IB</div><h3 class="mini-title">Pembinaan ibadah</h3><p class="mini-copy">Tilawah, kajian, dan tarawih saya jalankan sebagai pembiasaan disiplin spiritual yang konsisten.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Peran Kepemimpinan">
+      <div class="page-frame">
+        <img class="watermark" src="logo%20upi.png" alt="" aria-hidden="true">
+        <div class="page-meta">
+          <div class="chip"><img src="logo%20upi.png" alt="">Halaman 03 - Kepemimpinan</div>
+          <div class="counter">Sorotan kegiatan kampus dan forum publik</div>
+        </div>
+        <h2 class="title">Kepemimpinan dalam Kegiatan Ramadan Kampus</h2>
+        <p class="subtitle">Pengalaman Ramadan saya tidak hanya berada pada ruang ibadah personal, tetapi juga hadir dalam forum kampus yang menuntut kesiapan komunikasi, koordinasi, dan tanggung jawab. Dua pengalaman berikut menjadi sorotan utama dalam pembentukan karakter kepemimpinan saya.</p>
+        <div class="grid-2">
+          <div class="leadership-column">
+            <article class="card tilt">
+              <div class="accent">MC</div>
+              <h3 class="mini-title">MC pada kegiatan Nuzulul Quran di kampung</h3>
+              <p class="mini-copy">Menjadi pembawa acara pada kegiatan Nuzulul Quran di kampung mengharuskan saya menyusun ritme kegiatan, menjaga suasana tetap tertib, menyampaikan informasi dengan jelas, dan menyesuaikan diri terhadap dinamika forum masyarakat. Pengalaman ini memperkuat keberanian saya untuk tampil di depan umum sekaligus melatih sikap tenang, sigap, dan bertanggung jawab.</p>
+              <div class="dark-card" style="margin-top:18px;">
+                <p style="margin:0;">Saya memaknai peran MC bukan sekadar membacakan susunan acara, melainkan menjadi penghubung antara tertibnya kegiatan, kenyamanan peserta, dan keberhasilan acara secara keseluruhan.</p>
+              </div>
+              <div class="pill-row">
+                <span class="pill">Kepemimpinan</span>
+                <span class="pill">Percaya Diri</span>
+                <span class="pill">Komunikasi Formal</span>
+                <span class="pill">Tanggung Jawab</span>
+                <span class="pill">Public Speaking</span>
+              </div>
+            </article>
+            <section class="leadership-album leadership-album-panel tilt">
+              <div class="album-grid" id="page3AlbumGrid"></div>
+            </section>
+          </div>
+          <div class="support-stack">
+            <article class="support-card">
+              <div class="accent">RC</div>
+              <h3 class="mini-title">Panitia Ramadhan Recharge Vol. 2 di kampus</h3>
+              <p class="mini-copy">Keterlibatan sebagai panitia menuntut koordinasi, kerja tim, dan kesigapan dalam memastikan rangkaian kegiatan berjalan terarah. Pengalaman ini menambah wawasan saya tentang bagaimana sebuah kegiatan kolektif berhasil bukan hanya karena ide, tetapi karena pembagian peran dan tanggung jawab yang dijalankan dengan konsisten.</p>
+              <div class="pill-row">
+                <span class="pill">Koordinasi</span>
+                <span class="pill">Partisipasi Kampus</span>
+                <span class="pill">Kolaborasi</span>
+              </div>
+            </article>
+            <aside class="card tilt">
+              <h3 class="mini-title">Makna yang Saya Rasakan</h3>
+              <div class="timeline" id="leadershipTimeline">
+                <div class="timeline-item is-active">
+                  <button class="timeline-toggle" type="button" aria-expanded="true">
+                    <strong>Persiapan dan komunikasi</strong>
+                    <span class="timeline-arrow">+</span>
+                  </button>
+                  <div class="timeline-panel">
+                    <div class="timeline-panel-inner">
+                      <p>Saya belajar menata alur kegiatan, membaca kebutuhan forum, dan menjaga komunikasi tetap jelas serta efektif.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <button class="timeline-toggle" type="button" aria-expanded="false">
+                    <strong>Koordinasi dan kerja tim</strong>
+                    <span class="timeline-arrow">+</span>
+                  </button>
+                  <div class="timeline-panel">
+                    <div class="timeline-panel-inner">
+                      <p>Kegiatan kampus memperlihatkan bahwa kepemimpinan tidak selalu tampil di depan, tetapi juga hadir dalam kemampuan menyatukan peran.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <button class="timeline-toggle" type="button" aria-expanded="false">
+                    <strong>Manajemen tekanan forum</strong>
+                    <span class="timeline-arrow">+</span>
+                  </button>
+                  <div class="timeline-panel">
+                    <div class="timeline-panel-inner">
+                      <p>Saya belajar menjaga ketenangan ketika acara berjalan dinamis, sehingga keputusan kecil dapat diambil cepat tanpa mengganggu ritme kegiatan.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <button class="timeline-toggle" type="button" aria-expanded="false">
+                    <strong>Ketegasan mengambil peran</strong>
+                    <span class="timeline-arrow">+</span>
+                  </button>
+                  <div class="timeline-panel">
+                    <div class="timeline-panel-inner">
+                      <p>Pengalaman ini menuntut saya untuk tidak ragu menentukan sikap, terutama saat forum membutuhkan arahan yang jelas dan tertib.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <button class="timeline-toggle" type="button" aria-expanded="false">
+                    <strong>Dampak terhadap karakter</strong>
+                    <span class="timeline-arrow">+</span>
+                  </button>
+                  <div class="timeline-panel">
+                    <div class="timeline-panel-inner">
+                      <p>Pengalaman ini membuat saya lebih siap menghadapi forum, lebih disiplin, dan semakin memahami tanggung jawab dalam organisasi maupun kegiatan publik.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <button class="timeline-toggle" type="button" aria-expanded="false">
+                    <strong>Kepekaan membaca situasi</strong>
+                    <span class="timeline-arrow">+</span>
+                  </button>
+                  <div class="timeline-panel">
+                    <div class="timeline-panel-inner">
+                      <p>Saya semakin terlatih menyesuaikan cara bersikap dan berkomunikasi sesuai kondisi forum, sehingga peran yang dijalankan tidak hanya tepat, tetapi juga relevan dengan kebutuhan peserta dan jalannya kegiatan.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Aksi Sosial Ramadan">
+      <div class="page-frame">
+        <img class="watermark" src="logo%20upi.png" alt="" aria-hidden="true">
+        <div class="page-meta">
+          <div class="chip"><img src="logo%20upi.png" alt="">Halaman 04 - Aksi Sosial</div>
+          <div class="counter">Arahkan cursor atau ketuk untuk melihat dokumentasi</div>
+        </div>
+        <h2 class="title">Aksi Sosial yang Menumbuhkan Empati</h2>
+        <p class="subtitle">Selain berfokus pada pembinaan diri, Ramadan juga saya jalani melalui kegiatan sosial yang menempatkan kebersamaan dan kepedulian sebagai inti pengalaman. Dokumentasi dibuat muncul dari balik kartu cerita agar kesan pop-up lebih terasa.</p>
+        <div class="grid-2">
+          <div class="impact-stack">
+            <aside class="dark-card tilt">
+              <h3 class="mini-title" style="color:#fff5d4;">Arah Makna Kegiatan</h3>
+              <p>Interaksi sosial di bulan Ramadan memperlihatkan bahwa nilai PPKn tidak berhenti pada teori. Kegiatan berbagi menjadi sarana untuk belajar hadir, melihat kebutuhan orang lain, dan bekerja bersama dengan rasa hormat.</p>
+              <ul style="margin:14px 0 0; padding-left:18px;">
+                <li>Berbagi takjil memperkuat semangat berbagi kebahagiaan menjelang berbuka.</li>
+                <li>Kunjungan ke panti asuhan menumbuhkan kepekaan dan rasa syukur yang lebih mendalam.</li>
+                <li>Membantu sesama di lingkungan terdekat melatih kepedulian yang konsisten dan nyata.</li>
+              </ul>
+            </aside>
+            <article class="social-impact-card tilt">
+              <h3 class="mini-title">Jejak Dampak Sosial</h3>
+              <p>Bagian ini menegaskan bahwa aksi sosial Ramadan bukan hanya kegiatan tambahan, tetapi ruang nyata untuk menguji apakah nilai yang dipelajari benar-benar hadir dalam tindakan sehari-hari.</p>
+              <div class="impact-points">
+                <div class="impact-point">Empati harus hadir dalam tindakan, bukan berhenti pada simpati pasif.</div>
+                <div class="impact-point">Gotong royong lahir dari kerja nyata, bukan sekadar slogan kebersamaan.</div>
+                <div class="impact-point">Kepedulian yang baik dibangun lewat kebiasaan, bukan hanya momen musiman.</div>
+              </div>
+            </article>
+          </div>
+          <div class="reveal-list">
+            <button class="reveal" type="button" aria-expanded="false">
+              <span class="reveal-media">
+                <span class="reveal-photo has-image">
+                  <img class="reveal-photo-image" src="berbagi%20takjil.jpeg" alt="Dokumentasi berbagi takjil" style="object-position:center 58%;">
+                </span>
+              </span>
+              <span class="reveal-front">
+                <span class="reveal-icon">TKJ</span>
+                <span class="reveal-copy">
+                  <strong>Berbagi Takjil</strong>
+                  <span>Momen berbagi sederhana yang mempertemukan kepedulian, kerja sama, dan semangat melayani orang lain.</span>
+                </span>
+                <span class="reveal-mark">+</span>
+              </span>
+            </button>
+            <button class="reveal" type="button" aria-expanded="false">
+              <span class="reveal-media">
+                <span class="reveal-photo has-image">
+                  <img class="reveal-photo-image" src="berbagi%20panti.jpeg" alt="Dokumentasi berbagi di panti asuhan" style="object-position:center 42%;">
+                </span>
+              </span>
+              <span class="reveal-front">
+                <span class="reveal-icon">PNT</span>
+                <span class="reveal-copy">
+                  <strong>Berbagi di Panti Asuhan</strong>
+                  <span>Kegiatan yang memberi ruang untuk melatih empati, rasa syukur, dan kesadaran bahwa kebersamaan adalah nilai penting.</span>
+                </span>
+                <span class="reveal-mark">+</span>
+              </span>
+            </button>
+            <button class="reveal" type="button" aria-expanded="false">
+              <span class="reveal-media">
+                <span class="reveal-photo has-image">
+                  <img class="reveal-photo-image" src="membantu%20sesama.jpeg" alt="Dokumentasi membantu sesama" style="object-position:center 52%;">
+                </span>
+              </span>
+              <span class="reveal-front">
+                <span class="reveal-icon">BNT</span>
+                <span class="reveal-copy">
+                  <strong>Membantu Sesama</strong>
+                  <span>Kepedulian juga dimulai dari lingkungan terdekat melalui bantuan kecil yang dikerjakan dengan tanggung jawab.</span>
+                </span>
+                <span class="reveal-mark">+</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Aktivitas Keagamaan">
+      <div class="page-frame">
+        <img class="watermark" src="logo%20upi.png" alt="" aria-hidden="true">
+        <div class="page-meta">
+          <div class="chip"><img src="logo%20upi.png" alt="">Halaman 05 - Keagamaan</div>
+          <div class="counter">Klik aktivitas untuk membuka panel dokumentasi</div>
+        </div>
+        <h2 class="title">Aktivitas Keagamaan dan Pembinaan Diri</h2>
+        <p class="subtitle">Halaman ini menampilkan tiga kegiatan utama dalam bentuk panggung slide interaktif click-only. Panel dokumentasi akan terbuka setelah trigger dipilih, dengan ekspansi dominan ke kiri dan kanan agar pengalaman visual terasa rapi dan fokus.</p>
+        <div class="stage-shell">
+          <article class="dark-card tilt">
+            <p>Selama Ramadan, aktivitas keagamaan saya jalankan sebagai proses pembinaan diri yang utuh. Kajian, tilawah, dan pembiasaan ibadah bukan hanya rutinitas, tetapi menjadi cara untuk menjaga fokus, memperdalam refleksi, serta membangun disiplin harian yang lebih terarah.</p>
+          </article>
+          <div class="stage-layout">
+            <p class="stage-hint" id="page5Hint">Klik salah satu aktivitas untuk menampilkan dokumentasi. Klik lagi aktivitas yang sama untuk menutup panel.</p>
+            <div class="stage-triggers" id="page5Triggers"></div>
+            <div class="stage-panels" id="page5Panels"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Nilai PPKn dalam Praktik">
+      <div class="page-frame">
+        <img class="watermark" src="logo%20upi.png" alt="" aria-hidden="true">
+        <div class="page-meta">
+          <div class="chip"><img src="logo%20upi.png" alt="">Halaman 06 - Nilai PPKn</div>
+          <div class="counter">Value map interaktif yang saling terhubung</div>
+        </div>
+        <h2 class="title">Nilai PPKn dalam Praktik Keseharian</h2>
+        <p class="subtitle">Keseluruhan pengalaman Ramadan yang saya jalani memperlihatkan bahwa nilai-nilai PPKn dapat dibiasakan melalui tindakan sederhana namun konsisten. Peta nilai berikut dirancang lebih interaktif agar relasi antar nilai terlihat sebagai satu kesatuan karakter.</p>
+        <div class="value-map-shell">
+          <div class="value-map">
+            <div class="value-map-spotlight" aria-hidden="true"></div>
+            <svg class="map-lines" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+              <path class="line-rel line-religius line-tanggung line-kepemimpinan" d="M195 100 C310 180, 370 220, 500 310" fill="none" stroke="rgba(255,215,0,.42)" stroke-width="3"/>
+              <path class="line-rel line-gotong line-disiplin line-kepemimpinan" d="M805 100 C690 180, 630 220, 500 310" fill="none" stroke="rgba(32,178,170,.42)" stroke-width="3"/>
+              <path class="line-rel line-tanggung line-religius line-empati" d="M150 300 C285 300, 350 300, 500 310" fill="none" stroke="rgba(255,215,0,.36)" stroke-width="3"/>
+              <path class="line-rel line-disiplin line-gotong line-kepemimpinan" d="M850 300 C715 300, 650 300, 500 310" fill="none" stroke="rgba(32,178,170,.36)" stroke-width="3"/>
+              <path class="line-rel line-empati line-gotong line-tanggung" d="M220 520 C340 440, 395 390, 500 310" fill="none" stroke="rgba(255,215,0,.36)" stroke-width="3"/>
+              <path class="line-rel line-kepemimpinan line-disiplin line-religius" d="M780 520 C660 440, 605 390, 500 310" fill="none" stroke="rgba(32,178,170,.36)" stroke-width="3"/>
+            </svg>
+            <div class="value-core" id="valueCore">
+              <div class="value-core-topline" id="valueCoreTopline">Fokus aktif - Religius</div>
+              <h3>Ramadan sebagai ruang pendidikan karakter</h3>
+              <p id="valueCoreBody">Ibadah yang konsisten menjadi fondasi perilaku dan refleksi diri. Klik node atau chip relasi untuk melihat bagaimana nilai lain saling menguatkan.</p>
+              <div class="value-core-links" id="valueCoreLinks"></div>
+            </div>
+            <button class="value-node node-religius is-active" type="button" data-node="religius" data-title="Religius" data-detail="Tilawah, kajian, dan tarawih menjadi bentuk penguatan ibadah yang mendorong ketenangan, kontrol diri, dan orientasi hidup yang lebih baik selama Ramadan."><div class="accent">RL</div><strong>Religius</strong><span>Ibadah yang konsisten menjadi fondasi perilaku dan refleksi diri.</span></button>
+            <button class="value-node node-gotong" type="button" data-node="gotong" data-title="Gotong Royong" data-detail="Kegiatan sosial selama Ramadan memperlihatkan bahwa kebersamaan dan kerja sama menjadi cara paling nyata untuk menghadirkan nilai kewarganegaraan di tengah masyarakat."><div class="accent">GR</div><strong>Gotong Royong</strong><span>Kebersamaan hadir melalui kerja bersama dan kepedulian aktif.</span></button>
+            <button class="value-node node-tanggung" type="button" data-node="tanggung" data-title="Tanggung Jawab" data-detail="Peran sebagai MC dan panitia kampus melatih kemampuan saya untuk menyelesaikan amanah, menjaga alur kegiatan, dan bertindak konsisten terhadap tugas."><div class="accent">TG</div><strong>Tanggung Jawab</strong><span>Amanah dijalankan dengan persiapan, kesigapan, dan komitmen.</span></button>
+            <button class="value-node node-disiplin" type="button" data-node="disiplin" data-title="Disiplin" data-detail="Ritme sahur, ibadah, kajian, dan aktivitas kampus mengajarkan keteraturan, ketepatan waktu, dan konsistensi dalam menjalani setiap tanggung jawab harian."><div class="accent">DS</div><strong>Disiplin</strong><span>Keteraturan harian menjadi kebiasaan yang membentuk karakter.</span></button>
+            <button class="value-node node-empati" type="button" data-node="empati" data-title="Empati" data-detail="Kegiatan sosial dan relasi dengan sesama memperkuat kepekaan terhadap kebutuhan orang lain serta menumbuhkan rasa syukur yang lebih mendalam."><div class="accent">EM</div><strong>Empati</strong><span>Kepekaan sosial tumbuh dari pengalaman berbagi yang nyata.</span></button>
+            <button class="value-node node-kepemimpinan" type="button" data-node="kepemimpinan" data-title="Kepemimpinan" data-detail="Forum publik dan kegiatan kampus menegaskan bahwa kepemimpinan hadir melalui keberanian, komunikasi, koordinasi, serta kemampuan menjaga jalannya kegiatan dengan santun."><div class="accent">KP</div><strong>Kepemimpinan</strong><span>Memimpin berarti hadir, mengarahkan, dan menenangkan situasi.</span></button>
+            <div class="value-overlay" id="valueOverlay" aria-live="polite">
+              <strong id="valueOverlayTitle">Religius</strong>
+              <p id="valueOverlayBody">Tilawah, kajian, dan tarawih menjadi bentuk penguatan ibadah yang mendorong ketenangan, kontrol diri, dan orientasi hidup yang lebih baik selama Ramadan.</p>
+            </div>
+          </div>
+          <div class="value-detail-panel">
+            <strong id="valueDetailTitle">Religius</strong>
+            <p id="valueDetailBody">Tilawah, kajian, dan tarawih menjadi bentuk penguatan ibadah yang mendorong ketenangan, kontrol diri, dan orientasi hidup yang lebih baik selama Ramadan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" data-title="Dokumentasi dan Penutup">
+      <div class="page-frame">
+        <img class="watermark" src="logo%20upi.png" alt="" aria-hidden="true">
+        <div class="page-meta">
+          <div class="chip"><img src="logo%20upi.png" alt="">Halaman 07 - Penutup</div>
+          <div class="counter">Klik kartu untuk berganti visual dokumentasi</div>
+        </div>
+        <h2 class="title">Dokumentasi Kegiatan dan Simpulan Akhir</h2>
+        <p class="subtitle">Bagian ini menampilkan dokumentasi kegiatan dalam format gallery interaktif. Setiap kartu dirancang untuk menampung tiga gambar yang dapat berganti secara bergiliran setiap kali diklik, sehingga struktur finalnya sudah siap ketika aset asli Anda tersedia.</p>
+        <div class="gallery-grid" id="page7GalleryGrid"></div>
+        <div class="grid-2" style="margin-top:22px;">
+          <article class="card tilt">
+            <h3 class="mini-title">Penutup</h3>
+            <p class="mini-copy">Secara keseluruhan, Ramadan memberi saya pengalaman belajar yang utuh. Saya tidak hanya menjalankan ibadah secara personal, tetapi juga belajar memimpin, bekerja sama, berbagi, berpartisipasi dalam kegiatan kampus, dan merefleksikan tanggung jawab sosial. Kegiatan-kegiatan tersebut memperlihatkan bahwa nilai PPKn dapat ditumbuhkan melalui pengalaman yang nyata, kontekstual, dan dekat dengan kehidupan sehari-hari.</p>
+            <p class="mini-copy" style="margin-top:16px;">Sebagai mahasiswa PGSD, pengalaman ini menegaskan bahwa calon guru perlu hadir bukan hanya sebagai penyampai materi, tetapi juga sebagai teladan karakter. Dalam konteks mata kuliah Pembelajaran PKN di SD, Ramadan menjadi ruang praktik yang relevan untuk memahami bagaimana nilai kewarganegaraan dan karakter dihidupkan melalui tindakan sehari-hari.</p>
+            <div class="pill-row">
+              <span class="pill">Mochamad Fadhillah Yusup Fauzan</span>
+              <span class="pill">NIM 2403827</span>
+              <span class="pill">Arnawama Arutala</span>
+              <span class="pill">PGSD Kampus Sumedang</span>
+            </div>
+          </article>
+          <div class="reflection-stack">
+            <article class="reflection-card tilt">
+              <span class="reflection-label">Refleksi Akademik</span>
+              <h3>Ramadan sebagai ruang uji karakter dan kesadaran akademik</h3>
+              <p>Laporan ini menunjukkan bahwa pengalaman Ramadan dapat dibaca sebagai praktik pembelajaran karakter dan kewarganegaraan. Setiap kegiatan menghadirkan ruang untuk menguji konsistensi nilai, tanggung jawab peran, dan kemampuan berelasi secara sosial.</p>
+            </article>
+            <article class="quote-spotlight tilt">
+                <div class="quote-mark">"</div>
+                <p class="quote-text">Saya menolak menjadikan Ramadan sekadar ritual musiman; bagi saya, karakter calon guru diuji justru ketika kepemimpinan, empati, dan disiplin dipaksa bekerja di dunia nyata.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button class="ctrl" type="button" id="prevBtn">Previous</button>
+      <div class="ctrl-mid"><strong id="controlTitle">Cover Laporan</strong><span>Navigasi laporan seperti buku digital interaktif.</span></div>
+      <button class="ctrl" type="button" id="nextBtn">Next</button>
+    </div>
+  </main>
+
+  <script>
+    const profilePhoto = {
+      initials: "MF",
+      src: "Profile.png",
+      alt: "Foto profil Mochamad Fadhillah Yusup Fauzan",
+      note: "Saya memandang diri sebagai pribadi yang percaya diri, ambisius, dan kritis. Saya terbiasa bekerja secara terstruktur, membaca kebutuhan kegiatan dengan cermat, serta tidak mudah puas pada hasil yang biasa saja. Dalam setiap tanggung jawab, saya berusaha hadir dengan inisiatif, ketegasan, dan kemauan untuk mendorong pekerjaan berjalan lebih terarah dan matang."
+    };
+
+    const page3Album = {
+      title: "Album Dokumentasi Kepemimpinan",
+      helper: "Klik ikon ALB untuk mengganti foto",
+      frames: [
+        {
+          label: "MC Nuzulul Quran - Frame 01",
+          caption: "Frame ini mewakili momen pembukaan acara ketika suasana forum mulai dibangun secara tertib dan formal.",
+          visualClass: "visual-1",
+          src: "mc 1.jpeg",
+          position: "50% 88%"
+        },
+        {
+          label: "MC Nuzulul Quran - Frame 02",
+          caption: "Pergantian frame menandai fase ketika susunan acara diarahkan dengan tempo bicara yang terjaga dan jelas.",
+          visualClass: "visual-2",
+          src: "mc 2.jpeg",
+          position: "50% 84%"
+        },
+        {
+          label: "MC Nuzulul Quran - Frame 03",
+          caption: "Bagian ini merepresentasikan proses menjaga transisi antar segmen acara agar tetap rapi dan tidak memutus alur forum.",
+          visualClass: "visual-3",
+          src: "mc 3.jpeg",
+          position: "50% 56%"
+        },
+        {
+          label: "Panitia Ramadhan Recharge - Frame 01",
+          caption: "Frame ini merepresentasikan keterlibatan awal dalam kepanitiaan Ramadhan Recharge Vol. 2, terutama pada koordinasi teknis dan kesiapan jalannya kegiatan.",
+          visualClass: "visual-4",
+          src: "panitia 1.jpeg",
+          position: "50% 50%"
+        },
+        {
+          label: "Panitia Ramadhan Recharge - Frame 02",
+          caption: "Frame berikutnya menggambarkan kesinambungan peran panitia dalam menjaga kolaborasi tim, ritme acara, dan tanggung jawab selama kegiatan berlangsung.",
+          visualClass: "visual-5",
+          src: "panitia 2.jpeg",
+          position: "50% 50%"
+        }
+      ]
+    };
+
+    const page5Slides = [
+      {
+        key: "kajian",
+        align: "left",
+        icon: "KJN",
+        triggerTitle: "Kajian dan Dakwah",
+        triggerText: "Menguatkan wawasan dan penghayatan nilai melalui forum kajian Ramadan.",
+        panelTitle: "Kajian dan Dakwah sebagai ruang penguatan makna",
+        panelText: "Melalui kajian dan dakwah, saya belajar menghubungkan nilai keagamaan dengan kehidupan sehari-hari. Aktivitas ini membantu saya memahami Ramadan bukan hanya sebagai rutinitas ibadah, tetapi juga sebagai latihan karakter dan kedewasaan sikap.",
+        visualLabel: "Dokumentasi Kajian",
+        visualLabelSecondary: "Dokumentasi Forum Kajian",
+        visualSrc: "kajian%20dakwah%201.jpeg",
+        visualSecondarySrc: "kajian%20dakwah%202.jpeg",
+        visualPosition: "center 48%",
+        visualSecondaryPosition: "center 52%",
+        notes: [
+          "Fokus utama: memperluas cara pandang, menjaga adab, dan memperdalam makna ibadah.",
+          "Dampak pribadi: lebih reflektif dalam mengambil sikap dan lebih tertata dalam menjalani aktivitas harian."
+        ]
+      },
+      {
+        key: "tilawah",
+        align: "center",
+        icon: "TLW",
+        triggerTitle: "Tilawah dan Tadarus",
+        triggerText: "Menjaga konsistensi bacaan Al-Quran di tengah aktivitas kampus dan sosial.",
+        panelTitle: "Tilawah sebagai latihan konsistensi dan ketenangan",
+        panelText: "Pembiasaan tilawah membuat saya lebih disiplin terhadap waktu. Aktivitas ini memberi ruang untuk menata fokus, memperlambat ritme yang tergesa, dan menjaga suasana batin tetap stabil selama Ramadan.",
+        visualLabel: "Dokumentasi Tilawah",
+        visualLabelSecondary: "Dokumentasi Tadarus",
+        visualSrc: "tilawah%20tadarus%201.jpeg",
+        visualSecondarySrc: "tilawah%20tadarus%202.jpeg",
+        visualPosition: "center 56%",
+        visualSecondaryPosition: "center 38%",
+        notes: [
+          "Nilai yang terasa kuat: disiplin, ketekunan, dan kesadaran spiritual.",
+          "Kesan utama: ibadah yang konsisten justru memberi energi untuk aktivitas lain."
+        ]
+      },
+      {
+        key: "tarawih",
+        align: "right",
+        icon: "TRW",
+        triggerTitle: "Tarawih dan Ritme Harian",
+        triggerText: "Menjaga keteraturan ibadah sekaligus kedisiplinan dalam tanggung jawab harian.",
+        panelTitle: "Tarawih sebagai penutup hari yang menata ritme",
+        panelText: "Melalui tarawih dan penataan jadwal harian, saya belajar bahwa kedisiplinan bukan sesuatu yang kaku, melainkan kebiasaan yang menjaga hidup tetap tertib. Hal ini mendukung tanggung jawab saya dalam menyeimbangkan kegiatan pribadi, sosial, dan akademik.",
+        visualLabel: "Dokumentasi Tarawih",
+        visualLabelSecondary: "Dokumentasi Kegiatan Malam",
+        visualSrc: "tarawih%201.jpeg",
+        visualSecondarySrc: "tarawih%202.jpeg",
+        visualPosition: "center 54%",
+        visualSecondaryPosition: "center 42%",
+        notes: [
+          "Pembiasaan yang tumbuh: tepat waktu, konsisten, dan lebih tertata dalam menjalani hari.",
+          "Refleksi: disiplin ibadah sangat relevan dengan pembentukan karakter sebagai calon pendidik."
+        ]
+      }
+    ];
+
+    const page7Galleries = [
+      {
+        key: "mc",
+        icon: "KMP",
+        title: "Kegiatan Kampus",
+        description: "Dokumentasi keterlibatan saya dalam aktivitas kampus yang memperkuat pengalaman organisasi, koordinasi, dan partisipasi di lingkungan akademik.",
+        states: [
+          { label: "Kegiatan Kampus - Frame 01", className: "is-1", src: "kegiatan kampus 1.jpeg", position: "50% 48%", fit: "contain" },
+          { label: "Kegiatan Kampus - Frame 02", className: "is-2", src: "kegiatan kampus 2.jpeg", position: "50% 50%" },
+          { label: "Kegiatan Kampus - Frame 03", className: "is-3", src: "kegiatan kampus 3.jpeg", position: "50% 46%", fit: "contain" },
+          { label: "Kegiatan Kampus - Frame 04", className: "is-2", src: "kegiatan kampus 4.jpeg", position: "50% 50%" },
+          { label: "Kegiatan Kampus - Frame 05", className: "is-3", src: "kegiatan kampus 5.jpeg", position: "50% 50%", fit: "contain" }
+        ]
+      },
+      {
+        key: "peskil",
+        icon: "PMT",
+        title: "Pemateri di Pesantren Kilat di SD Pataruman",
+        description: "Dokumentasi sesi ketika saya menyampaikan materi dalam kegiatan pesantren kilat sebagai pengalaman berbagi di lingkungan sekolah dasar.",
+        states: [
+          { label: "Pesantren Kilat - Frame 01", className: "is-1", src: "pesantren kilat 1.jpeg", position: "50% 50%", fit: "contain" },
+          { label: "Pesantren Kilat - Frame 02", className: "is-2", src: "pesantren kilat 2.jpeg", position: "50% 50%", fit: "contain" },
+          { label: "Pesantren Kilat - Frame 03", className: "is-3", src: "pesantren kilat 3.jpeg", position: "50% 52%" },
+          { label: "Pesantren Kilat - Frame 04", className: "is-2", src: "pesantren kilat 4.jpeg", position: "50% 50%" }
+        ]
+      },
+      {
+        key: "bukber",
+        icon: "BKS",
+        title: "Kegiatan Buka Bersama",
+        description: "Dokumentasi suasana kebersamaan yang memperkuat relasi sosial, kehangatan, dan solidaritas selama Ramadan.",
+        states: [
+          { label: "Buka Bersama - Frame 01", className: "is-1", src: "buka bersama 1.jpeg", position: "50% 50%", fit: "contain" },
+          { label: "Buka Bersama - Frame 02", className: "is-2", src: "buka bersama 2.jpeg", position: "50% 52%", fit: "contain" },
+          { label: "Buka Bersama - Frame 03", className: "is-3", src: "buka bersama 3.jpeg", position: "50% 50%", fit: "contain" },
+          { label: "Buka Bersama - Frame 04", className: "is-2", src: "buka bersama 4.jpeg", position: "50% 50%" }
+        ]
+      }
+    ];
+
+    const pages = Array.from(document.querySelectorAll(".page"));
+    const chapterButtons = Array.from(document.querySelectorAll(".chapter-btn"));
+    const progressBar = document.getElementById("progressBar");
+    const pageCounter = document.getElementById("pageCounter");
+    const pageLabel = document.getElementById("pageLabel");
+    const controlTitle = document.getElementById("controlTitle");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const bookShell = document.querySelector(".book-shell");
+    const masthead = document.querySelector(".masthead");
+    const revealCards = Array.from(document.querySelectorAll(".reveal"));
+    const profilePortraitVisual = document.getElementById("profilePortraitVisual");
+    const profilePortraitImage = document.getElementById("profilePortraitImage");
+    const profileInitials = document.getElementById("profileInitials");
+    const profilePortraitNote = document.getElementById("profilePortraitNote");
+    const page3AlbumGrid = document.getElementById("page3AlbumGrid");
+    const page5Triggers = document.getElementById("page5Triggers");
+    const page5Panels = document.getElementById("page5Panels");
+    const page5Hint = document.getElementById("page5Hint");
+    const stageLayout = document.querySelector(".stage-layout");
+    const valueMap = document.querySelector(".value-map");
+    const valueNodes = Array.from(document.querySelectorAll(".value-node"));
+    const mapLinePaths = Array.from(document.querySelectorAll(".map-lines .line-rel"));
+    const valueCore = document.getElementById("valueCore");
+    const valueCoreTopline = document.getElementById("valueCoreTopline");
+    const valueCoreBody = document.getElementById("valueCoreBody");
+    const valueCoreLinks = document.getElementById("valueCoreLinks");
+    const valueDetailTitle = document.getElementById("valueDetailTitle");
+    const valueDetailBody = document.getElementById("valueDetailBody");
+    const valueOverlay = document.getElementById("valueOverlay");
+    const valueOverlayTitle = document.getElementById("valueOverlayTitle");
+    const valueOverlayBody = document.getElementById("valueOverlayBody");
+    const leadershipTimeline = document.getElementById("leadershipTimeline");
+    const page7GalleryGrid = document.getElementById("page7GalleryGrid");
+    let currentPage = 0;
+    let activeStageIndex = null;
+    let page3FrameIndex = 0;
+    let lastScrollY = window.scrollY;
+    let isHeaderHidden = false;
+
+    function setMastheadHidden(hidden) {
+      isHeaderHidden = hidden;
+      masthead.classList.toggle("is-hidden", hidden);
+    }
+
+    function handleMastheadVisibility() {
+      const currentScrollY = window.scrollY;
+
+      if (currentScrollY <= 24) {
+        setMastheadHidden(false);
+        lastScrollY = currentScrollY;
+        return;
+      }
+
+      const delta = currentScrollY - lastScrollY;
+
+      if (Math.abs(delta) < 8) {
+        return;
+      }
+
+      if (delta > 0 && currentScrollY > 180) {
+        setMastheadHidden(true);
+      } else {
+        setMastheadHidden(false);
+      }
+
+      lastScrollY = currentScrollY;
+    }
+
+    function closeRevealCards(exceptCard) {
+      revealCards.forEach((card) => {
+        const isOpen = card === exceptCard;
+        card.classList.toggle("is-open", isOpen);
+        card.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      });
+    }
+
+    function updatePage() {
+      pages.forEach((page, index) => {
+        page.classList.toggle("is-active", index === currentPage);
+      });
+
+      chapterButtons.forEach((button, index) => {
+        button.classList.toggle("is-active", index === currentPage);
+        button.setAttribute("aria-current", index === currentPage ? "page" : "false");
+      });
+
+      const activeTitle = pages[currentPage].dataset.title;
+      const progress = ((currentPage + 1) / pages.length) * 100;
+      pageCounter.textContent = String(currentPage + 1).padStart(2, "0");
+      pageLabel.textContent = activeTitle;
+      controlTitle.textContent = activeTitle;
+      progressBar.style.width = progress + "%";
+      prevBtn.disabled = currentPage === 0;
+      nextBtn.disabled = currentPage === pages.length - 1;
+    }
+
+    function goToPage(nextIndex) {
+      if (nextIndex < 0 || nextIndex >= pages.length || nextIndex === currentPage) {
+        return;
+      }
+
+      currentPage = nextIndex;
+      setMastheadHidden(false);
+      updatePage();
+      closeRevealCards();
+      window.scrollTo({ top: bookShell.offsetTop - 90, behavior: "smooth" });
+    }
+
+    function renderProfilePhoto() {
+      profileInitials.textContent = profilePhoto.initials;
+      profilePortraitNote.textContent = profilePhoto.note;
+
+      if (!profilePhoto.src) {
+        return;
+      }
+
+      profilePortraitImage.src = profilePhoto.src;
+      profilePortraitImage.alt = profilePhoto.alt;
+      profilePortraitImage.addEventListener("load", () => {
+        profilePortraitVisual.classList.add("has-photo");
+      }, { once: true });
+      profilePortraitImage.addEventListener("error", () => {
+        profilePortraitVisual.classList.remove("has-photo");
+      }, { once: true });
+    }
+
+    function renderPage3Album() {
+      const frame = page3Album.frames[page3FrameIndex];
+      const mediaMarkup = frame.src
+        ? `<img class="album-real-photo" src="${frame.src}" alt="${frame.label}" style="--album-photo-position:${frame.position || "center center"};">`
+        : `
+          <div class="album-photo-card">
+            <div class="album-photo-chip">Placeholder Foto</div>
+            <div class="album-photo-scene ${frame.visualClass}">
+              <div class="album-photo-surface"></div>
+            </div>
+          </div>
+        `;
+
+      page3AlbumGrid.innerHTML = `
+        <article class="album-single" data-frame-index="${page3FrameIndex}">
+          <div class="leadership-album-head">
+            <h3>${page3Album.title}</h3>
+            <button class="album-cycle-btn" type="button" aria-label="Ganti foto album kepemimpinan" id="page3AlbumCycle">ALB</button>
+          </div>
+          <div class="leadership-album-head" style="margin:0 0 10px;">
+            <span>${page3Album.helper}</span>
+            <span class="album-progress">${page3FrameIndex + 1} / ${page3Album.frames.length}</span>
+          </div>
+          <div class="album-visual${frame.src ? " has-real-photo" : ""}" data-album-visual>
+            <span class="album-step">Frame ${String(page3FrameIndex + 1).padStart(2, "0")}</span>
+            ${mediaMarkup}
+          </div>
+          <div class="album-meta">
+            <span class="album-state">${frame.label}</span>
+          </div>
+          <p class="album-caption">${frame.caption}</p>
+        </article>
+      `;
+
+      const cycleButton = document.getElementById("page3AlbumCycle");
+
+      cycleButton.addEventListener("click", () => {
+        page3FrameIndex = (page3FrameIndex + 1) % page3Album.frames.length;
+        renderPage3Album();
+      });
+    }
+
+    function renderPage5Stage() {
+      page5Triggers.innerHTML = page5Slides.map((slide, index) => `
+        <button class="stage-trigger${index === activeStageIndex ? " is-active" : ""}" type="button" data-stage-index="${index}">
+          <div class="accent">${slide.icon}</div>
+          <strong>${slide.triggerTitle}</strong>
+          <span>${slide.triggerText}</span>
+          <div class="stage-trigger-foot">
+            <span class="stage-trigger-cta">Klik untuk buka</span>
+            <span class="stage-trigger-arrow">+</span>
+          </div>
+        </button>
+      `).join("");
+
+      page5Panels.innerHTML = page5Slides.map((slide, index) => `
+        <article class="stage-panel align-${slide.align}${index === activeStageIndex ? " is-active" : ""}" data-stage-panel="${index}">
+          <div class="stage-media-stack">
+            <div class="stage-visual${slide.visualSrc ? " has-image" : ""}" data-label="${slide.visualLabel}">
+              ${slide.visualSrc ? `<img class="stage-visual-image" src="${slide.visualSrc}" alt="${slide.visualLabel}" style="object-position:${slide.visualPosition || "center center"};">` : ""}
+            </div>
+            <div class="stage-visual stage-visual-secondary${slide.visualSecondarySrc ? " has-image" : ""}" data-label="${slide.visualLabelSecondary}">
+              ${slide.visualSecondarySrc ? `<img class="stage-visual-image${slide.visualSecondaryFit === "contain" ? " is-contain" : ""}" src="${slide.visualSecondarySrc}" alt="${slide.visualLabelSecondary}" style="object-position:${slide.visualSecondaryPosition || "center center"};">` : ""}
+            </div>
+          </div>
+          <div class="stage-copy">
+            <div class="stage-head">
+              <div class="stage-meta">${slide.triggerTitle}</div>
+              <button class="stage-close-btn" type="button" data-stage-close>Tutup</button>
+            </div>
+            <h3>${slide.panelTitle}</h3>
+            <p>${slide.panelText}</p>
+            <div class="stage-notes">
+              ${slide.notes.map((note) => `<div class="stage-note">${note}</div>`).join("")}
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      const triggerButtons = Array.from(page5Triggers.querySelectorAll(".stage-trigger"));
+      const panelCards = Array.from(page5Panels.querySelectorAll(".stage-panel"));
+      const closeButtons = Array.from(page5Panels.querySelectorAll("[data-stage-close]"));
+
+      function adjustStageCanvas() {
+        if (window.matchMedia("(max-width: 860px)").matches) {
+          stageLayout.style.minHeight = "";
+          return;
+        }
+
+        const triggerHeight = page5Triggers.offsetHeight || 0;
+        const activePanel = page5Panels.querySelector(".stage-panel.is-active");
+        const panelHeight = activePanel ? activePanel.offsetHeight : 0;
+        const safeHeight = activePanel
+          ? Math.max(triggerHeight + 18, panelHeight + 26)
+          : triggerHeight + 18;
+        stageLayout.style.minHeight = `${safeHeight}px`;
+      }
+
+      function setActiveStage(index, { toggle = false } = {}) {
+        if (toggle && activeStageIndex === index) {
+          activeStageIndex = null;
+        } else {
+          activeStageIndex = index;
+        }
+        triggerButtons.forEach((button, buttonIndex) => {
+          button.classList.toggle("is-active", buttonIndex === activeStageIndex);
+          button.classList.toggle("stage-is-dimmed", activeStageIndex !== null && buttonIndex !== activeStageIndex);
+          button.setAttribute("aria-expanded", buttonIndex === activeStageIndex ? "true" : "false");
+        });
+        panelCards.forEach((panel, panelIndex) => {
+          panel.classList.toggle("is-active", panelIndex === activeStageIndex);
+        });
+        page5Hint.classList.toggle("is-hidden", activeStageIndex !== null);
+        adjustStageCanvas();
+      }
+
+      triggerButtons.forEach((button) => {
+        const index = Number(button.dataset.stageIndex);
+        button.addEventListener("click", () => setActiveStage(index, { toggle: true }));
+      });
+
+      closeButtons.forEach((button) => {
+        button.addEventListener("click", (event) => {
+          event.stopPropagation();
+          setActiveStage(null);
+        });
+      });
+
+      stageLayout.addEventListener("click", (event) => {
+        if (activeStageIndex === null) {
+          return;
+        }
+        const clickedPanel = event.target.closest(".stage-panel.is-active");
+        const clickedTrigger = event.target.closest(".stage-trigger");
+        const clickedClose = event.target.closest("[data-stage-close]");
+        if (!clickedPanel && !clickedTrigger && !clickedClose) {
+          setActiveStage(null);
+        }
+      });
+
+      setActiveStage(activeStageIndex);
+      window.addEventListener("resize", adjustStageCanvas);
+    }
+
+    function bindValueMap() {
+      const nodeLookup = Object.fromEntries(
+        valueNodes.map((node) => [node.dataset.node, node])
+      );
+      const valueRelations = mapLinePaths.reduce((accumulator, line) => {
+        const keys = Array.from(line.classList)
+          .filter((className) => className.startsWith("line-") && className !== "line-rel")
+          .map((className) => className.replace("line-", ""));
+
+        keys.forEach((key) => {
+          accumulator[key] ??= new Set();
+          keys.forEach((otherKey) => {
+            if (otherKey !== key) {
+              accumulator[key].add(otherKey);
+            }
+          });
+        });
+
+        return accumulator;
+      }, {});
+
+      const valueToneMap = {
+        religius: { glow: "rgba(255,215,0,.18)", rim: "rgba(255,246,204,.16)" },
+        gotong: { glow: "rgba(32,178,170,.18)", rim: "rgba(199,245,238,.16)" },
+        tanggung: { glow: "rgba(255,215,0,.16)", rim: "rgba(215,245,240,.15)" },
+        disiplin: { glow: "rgba(32,178,170,.18)", rim: "rgba(224,249,246,.16)" },
+        empati: { glow: "rgba(255,215,0,.17)", rim: "rgba(255,244,214,.15)" },
+        kepemimpinan: { glow: "rgba(32,178,170,.2)", rim: "rgba(219,247,243,.18)" }
+      };
+
+      let activeValueNode = null;
+
+      function hideValueOverlay() {
+        valueOverlay.classList.remove("is-visible");
+      }
+
+      function showValueOverlay(node) {
+        valueOverlayTitle.textContent = node.dataset.title;
+        valueOverlayBody.textContent = node.dataset.detail;
+
+        if (window.matchMedia("(max-width: 860px)").matches) {
+          valueOverlay.classList.add("is-visible");
+          return;
+        }
+
+        const mapRect = valueMap.getBoundingClientRect();
+        const nodeRect = node.getBoundingClientRect();
+        const overlayRect = valueOverlay.getBoundingClientRect();
+
+        let left = nodeRect.left - mapRect.left + (nodeRect.width / 2);
+        let top = nodeRect.top - mapRect.top - overlayRect.height - 12;
+
+        const minLeft = (overlayRect.width / 2) + 12;
+        const maxLeft = mapRect.width - (overlayRect.width / 2) - 12;
+        left = Math.min(maxLeft, Math.max(minLeft, left));
+
+        const minTop = 12;
+        const maxTop = mapRect.height - overlayRect.height - 12;
+        top = Math.min(maxTop, Math.max(minTop, top));
+
+        const nodeCenterWithinMap = nodeRect.left - mapRect.left + (nodeRect.width / 2);
+        const overlayLeftEdge = left - (overlayRect.width / 2);
+        const arrowLeft = Math.min(
+          overlayRect.width - 22,
+          Math.max(22, nodeCenterWithinMap - overlayLeftEdge)
+        );
+
+        valueOverlay.style.left = `${left}px`;
+        valueOverlay.style.top = `${top}px`;
+        valueOverlay.style.setProperty("--overlay-arrow-left", `${arrowLeft}px`);
+        valueOverlay.classList.add("is-visible");
+      }
+
+      function updateValueCore(node, relatedKeys) {
+        valueCoreTopline.textContent = `Fokus aktif - ${node.dataset.title}`;
+        valueCoreBody.textContent = `${node.querySelector("span")?.textContent || node.dataset.detail} Klik node lain atau chip relasi untuk menelusuri keterhubungan nilainya.`;
+        valueCore.classList.add("is-active");
+        valueCoreLinks.innerHTML = [node.dataset.node, ...relatedKeys].map((key) => {
+          const relatedNode = nodeLookup[key];
+          if (!relatedNode) {
+            return "";
+          }
+          return `<button class="value-core-link${key === node.dataset.node ? " is-current" : ""}" type="button" data-core-node="${key}">${relatedNode.dataset.title}</button>`;
+        }).join("");
+      }
+
+      function syncValueMapTone(nodeKey) {
+        const tone = valueToneMap[nodeKey] || valueToneMap.religius;
+        valueMap.style.setProperty("--focus-glow", tone.glow);
+        valueMap.style.setProperty("--focus-rim", tone.rim);
+      }
+
+      function resetNodeTilt(node) {
+        node.style.setProperty("--node-rx", "0deg");
+        node.style.setProperty("--node-ry", "0deg");
+      }
+
+      function setActiveNode(node, { showOverlay = false } = {}) {
+        activeValueNode = node;
+        valueNodes.forEach((item) => item.classList.toggle("is-active", item === node));
+        valueDetailTitle.textContent = node.dataset.title;
+        valueDetailBody.textContent = node.dataset.detail;
+        const nodeKey = node.dataset.node;
+        const relatedKeys = Array.from(valueRelations[nodeKey] || []);
+        valueNodes.forEach((item) => {
+          const itemKey = item.dataset.node;
+          item.classList.toggle("is-linked", item !== node && relatedKeys.includes(itemKey));
+        });
+        mapLinePaths.forEach((line) => {
+          const lineKeys = Array.from(line.classList)
+            .filter((className) => className.startsWith("line-") && className !== "line-rel")
+            .map((className) => className.replace("line-", ""));
+          const hasActive = lineKeys.includes(nodeKey);
+          const hasRelated = !hasActive && lineKeys.some((key) => relatedKeys.includes(key));
+          line.classList.toggle("is-highlight", hasActive);
+          line.classList.toggle("is-soft-highlight", hasRelated);
+        });
+        updateValueCore(node, relatedKeys);
+        syncValueMapTone(nodeKey);
+
+        if (showOverlay) {
+          showValueOverlay(node);
+        }
+      }
+
+      valueNodes.forEach((node) => {
+        node.addEventListener("click", () => setActiveNode(node, { showOverlay: true }));
+        node.addEventListener("focus", () => setActiveNode(node, { showOverlay: true }));
+        node.addEventListener("pointermove", (event) => {
+          if (window.matchMedia("(max-width: 860px)").matches) {
+            return;
+          }
+          const rect = node.getBoundingClientRect();
+          const offsetX = ((event.clientX - rect.left) / rect.width) - 0.5;
+          const offsetY = ((event.clientY - rect.top) / rect.height) - 0.5;
+          node.style.setProperty("--node-rx", `${(-offsetY * 8).toFixed(2)}deg`);
+          node.style.setProperty("--node-ry", `${(offsetX * 10).toFixed(2)}deg`);
+        });
+        node.addEventListener("pointerleave", () => resetNodeTilt(node));
+      });
+
+      valueCoreLinks.addEventListener("click", (event) => {
+        const chip = event.target.closest("[data-core-node]");
+        if (!chip) {
+          return;
+        }
+        const nextNode = nodeLookup[chip.dataset.coreNode];
+        if (nextNode) {
+          setActiveNode(nextNode, { showOverlay: true });
+        }
+      });
+
+      valueMap.addEventListener("pointermove", (event) => {
+        if (window.matchMedia("(max-width: 860px)").matches) {
+          return;
+        }
+        const rect = valueMap.getBoundingClientRect();
+        const percentX = ((event.clientX - rect.left) / rect.width) * 100;
+        const percentY = ((event.clientY - rect.top) / rect.height) * 100;
+        valueMap.style.setProperty("--map-x", `${percentX}%`);
+        valueMap.style.setProperty("--map-y", `${percentY}%`);
+        valueMap.classList.add("is-engaged");
+      });
+
+      valueMap.addEventListener("pointerleave", () => {
+        valueMap.style.setProperty("--map-x", "50%");
+        valueMap.style.setProperty("--map-y", "50%");
+        valueMap.classList.remove("is-engaged");
+        valueNodes.forEach((node) => resetNodeTilt(node));
+      });
+
+      const initialNode = valueNodes.find((node) => node.classList.contains("is-active")) || valueNodes[0];
+      if (initialNode) {
+        setActiveNode(initialNode);
+        hideValueOverlay();
+      }
+
+      document.addEventListener("click", (event) => {
+        if (!event.target.closest(".value-map")) {
+          hideValueOverlay();
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (!activeValueNode || !valueOverlay.classList.contains("is-visible")) {
+          return;
+        }
+        showValueOverlay(activeValueNode);
+      });
+    }
+
+    function buildGalleryView(state) {
+      let imageMarkup = "";
+
+      if (state.src) {
+        if (state.fit === "contain") {
+          imageMarkup = `
+            <div class="gallery-view-media is-portrait">
+              <img class="gallery-view-backdrop" src="${state.src}" alt="" aria-hidden="true" style="object-position:${state.position || "center center"};">
+              <div class="gallery-view-portrait-frame">
+                <img class="gallery-view-portrait-image" src="${state.src}" alt="${state.label}" style="object-position:${state.position || "center center"};">
+              </div>
+            </div>
+          `;
+        } else {
+          imageMarkup = `<img class="gallery-view-image" src="${state.src}" alt="${state.label}" style="object-position:${state.position || "center center"};">`;
+        }
+      }
+
+      return `
+        ${imageMarkup}
+        <div class="gallery-state">${state.label}</div>
+      `;
+    }
+
+    function renderPage7Galleries() {
+      page7GalleryGrid.innerHTML = page7Galleries.map((item) => `
+        <button class="gallery-card-button tilt" type="button" data-gallery-key="${item.key}" data-gallery-index="0">
+          <div class="gallery-head">
+            <span class="gallery-icon">${item.icon}</span>
+            <span class="gallery-step">1 / ${item.states.length}</span>
+          </div>
+          <div class="gallery-view ${item.states[0].className}${item.states[0].src ? " has-image" : ""}${item.states[0].fit === "contain" ? " portrait-mode" : ""}">${buildGalleryView(item.states[0])}</div>
+          <h3>${item.title}</h3>
+          <p>${item.description}</p>
+        </button>
+      `).join("");
+
+      const galleryButtons = Array.from(page7GalleryGrid.querySelectorAll(".gallery-card-button"));
+
+      galleryButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const item = page7Galleries.find((gallery) => gallery.key === button.dataset.galleryKey);
+          const nextIndex = (Number(button.dataset.galleryIndex) + 1) % item.states.length;
+          const nextState = item.states[nextIndex];
+          const visual = button.querySelector(".gallery-view");
+          const step = button.querySelector(".gallery-step");
+
+          button.dataset.galleryIndex = String(nextIndex);
+          visual.className = `gallery-view ${nextState.className}${nextState.src ? " has-image" : ""}${nextState.fit === "contain" ? " portrait-mode" : ""}`;
+          visual.innerHTML = buildGalleryView(nextState);
+          step.textContent = `${nextIndex + 1} / ${item.states.length}`;
+        });
+      });
+    }
+
+    function bindDecorativeCardBursts() {
+      const eligibleCards = Array.from(document.querySelectorAll(".tilt, .support-card")).filter((card) => {
+        if (card.tagName === "BUTTON") {
+          return false;
+        }
+
+        if (card.matches(".gallery-card-button, .reveal, .stage-trigger, .value-node")) {
+          return false;
+        }
+
+        if (card.querySelector("button, a, input, select, textarea")) {
+          return false;
+        }
+
+        return true;
+      });
+
+      function resolveBurstTheme(card) {
+        return (
+          card.classList.contains("dark-card") ||
+          card.classList.contains("profile-intro-card") ||
+          card.classList.contains("reflection-card") ||
+          card.classList.contains("cover-main")
+        ) ? "moon" : "star";
+      }
+
+      function spawnBurst(card, event) {
+        const sparkLayer = card.querySelector(".card-spark-layer");
+
+        if (!sparkLayer) {
+          return;
+        }
+
+        const rect = card.getBoundingClientRect();
+        const originX = Math.min(rect.width - 24, Math.max(24, event.clientX - rect.left));
+        const originY = Math.min(rect.height - 24, Math.max(24, event.clientY - rect.top));
+        const theme = card.dataset.burstTheme || "star";
+        const symbols = theme === "moon"
+          ? ["☾", "☽", "☾", "☽", "☾", "☽", "☾"]
+          : ["✦", "✧", "★", "✦", "✶", "✦", "✧", "★", "✦"];
+        const count = theme === "moon" ? 7 : 10;
+
+        card.classList.remove("is-bursting");
+        void card.offsetWidth;
+        card.classList.add("is-bursting");
+        window.setTimeout(() => card.classList.remove("is-bursting"), 360);
+
+        for (let index = 0; index < count; index += 1) {
+          const spark = document.createElement("span");
+          const spread = (Math.random() - 0.5) * (theme === "moon" ? 150 : 190);
+          const lift = -(42 + Math.random() * 40);
+          const fall = 62 + Math.random() * 78;
+          const drift = spread * (0.32 + Math.random() * 0.36);
+          const size = theme === "moon"
+            ? 22 + Math.random() * 12
+            : 18 + Math.random() * 14;
+
+          spark.className = `card-spark ${theme}`;
+          spark.textContent = symbols[index % symbols.length];
+          spark.style.setProperty("--spark-origin-x", `${originX}px`);
+          spark.style.setProperty("--spark-origin-y", `${originY}px`);
+          spark.style.setProperty("--spark-dx", `${spread.toFixed(2)}px`);
+          spark.style.setProperty("--spark-dy", `${lift.toFixed(2)}px`);
+          spark.style.setProperty("--spark-drift", `${drift.toFixed(2)}px`);
+          spark.style.setProperty("--spark-fall", `${fall.toFixed(2)}px`);
+          spark.style.setProperty("--spark-size", `${size.toFixed(2)}px`);
+          spark.style.setProperty("--spark-rotate-a", `${Math.round((Math.random() - 0.5) * 90)}deg`);
+          spark.style.setProperty("--spark-rotate-b", `${Math.round((Math.random() - 0.5) * 260)}deg`);
+          spark.style.setProperty("--spark-duration", `${(1.48 + Math.random() * 0.52).toFixed(2)}s`);
+
+          spark.addEventListener("animationend", () => spark.remove(), { once: true });
+          sparkLayer.appendChild(spark);
+        }
+      }
+
+      eligibleCards.forEach((card) => {
+        if (card.dataset.burstBound === "true") {
+          return;
+        }
+
+        card.dataset.burstBound = "true";
+        card.dataset.burstTheme = resolveBurstTheme(card);
+        card.classList.add("click-burst-card");
+
+        const sparkLayer = document.createElement("span");
+        sparkLayer.className = "card-spark-layer";
+        sparkLayer.setAttribute("aria-hidden", "true");
+        card.appendChild(sparkLayer);
+
+        card.addEventListener("click", (event) => {
+          spawnBurst(card, event);
+        });
+      });
+    }
+
+    function bindLeadershipTimeline() {
+      if (!leadershipTimeline) {
+        return;
+      }
+
+      const items = Array.from(leadershipTimeline.querySelectorAll(".timeline-item"));
+      const toggles = Array.from(leadershipTimeline.querySelectorAll(".timeline-toggle"));
+
+      items.forEach((item) => {
+        const toggle = item.querySelector(".timeline-toggle");
+        if (toggle) {
+          toggle.setAttribute("aria-expanded", item.classList.contains("is-active") ? "true" : "false");
+        }
+      });
+
+      toggles.forEach((toggle) => {
+        toggle.addEventListener("click", () => {
+          const item = toggle.closest(".timeline-item");
+          const nextIsActive = !item.classList.contains("is-active");
+          item.classList.toggle("is-active", nextIsActive);
+          toggle.setAttribute("aria-expanded", nextIsActive ? "true" : "false");
+        });
+      });
+    }
+
+    chapterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        goToPage(Number(button.dataset.page));
+      });
+    });
+
+    prevBtn.addEventListener("click", () => goToPage(currentPage - 1));
+    nextBtn.addEventListener("click", () => goToPage(currentPage + 1));
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowRight") {
+        goToPage(currentPage + 1);
+      }
+
+      if (event.key === "ArrowLeft") {
+        goToPage(currentPage - 1);
+      }
+
+      if (event.key === "Escape") {
+        const activeCloseButton = page5Panels.querySelector(".stage-panel.is-active [data-stage-close]");
+        if (activeCloseButton) {
+          activeCloseButton.click();
+        }
+      }
+    });
+
+    revealCards.forEach((card) => {
+      card.addEventListener("click", (event) => {
+        const willOpen = !card.classList.contains("is-open");
+        closeRevealCards(willOpen ? card : null);
+        event.stopPropagation();
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest(".reveal")) {
+        closeRevealCards();
+      }
+    });
+
+    window.addEventListener("scroll", handleMastheadVisibility, { passive: true });
+
+    renderProfilePhoto();
+    renderPage3Album();
+    renderPage5Stage();
+    bindLeadershipTimeline();
+    bindValueMap();
+    renderPage7Galleries();
+    bindDecorativeCardBursts();
+    updatePage();
+    setMastheadHidden(false);
+  </script>
+</body>
+</html>
