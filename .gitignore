@@ -5,3 +5,4 @@ output/playwright/
 mobile-home.png
 Thumbs.db
 .DS_Store
+*.log
